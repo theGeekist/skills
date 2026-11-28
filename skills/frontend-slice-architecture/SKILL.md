@@ -9,7 +9,26 @@ metadata:
 
 # Frontend architecture
 
-Keep related interface behaviour inside its feature. Let scenes bring features together, and move reusable code into shared locations only when repetition justifies it. Apply this model when the user chooses it or asks for a review against it.
+The architecture has three distinct ownership roles. Apply these roles before deciding where code belongs or how it should be composed.
+
+| Role | Responsibility |
+| --- | --- |
+| `components/` | Standalone, feature-agnostic UI primitives and dumb layout containers. Local interaction state is allowed; feature semantics and workflow rules are not. |
+| `features/<feature>/` | Autonomous, cohesive interface capabilities owning their UI, behaviour, state, hooks, local components and copy. Expose a stable public surface; keep internals private and package-ready. |
+| `scenes/<platform>/` | Platform-specific pages/screens composing features and layout containers, owning top-level routes, navigation and orchestration. Do not absorb feature behaviour or make scenes reusable abstractions. |
+
+These are ownership roles, not a mandatory rendering hierarchy. Features remain siblings; scenes coordinate their workflows. Promote shared abstractions only after demonstrated repetition and stability. Apply this model when the user chooses it or asks for a review against it.
+
+## Compose within each role
+
+- Use functional programming first. Prefer composable functions, pure transformations and explicit dependencies; isolate necessary state and effects in logical components or hooks.
+- Separate presentation from logical components. Presentational components render supplied data and behaviour; logical components own state and feature behaviour. The distinction does not introduce another architecture layer or dictate file placement.
+- Dumb containers drive layout through composition. Shared containers remain independent of feature semantics; feature-specific layout can remain with its feature; scenes compose page layout.
+- Reference user-facing text from dictionaries owned by the feature or genuinely agnostic component introducing the copy. Scene-owned copy belongs with the scene. Do not embed user-facing copy in markup except text received directly from the server. This applies even with one locale; preserve locale-aware formatting and runtime locale composition.
+- Three or more levels of markup nesting are a clear signal to reconsider composition and extract a meaningful component or layout boundary. Do not confuse markup depth with feature ownership, folder depth or runtime DOM depth.
+- A single file may contain multiple related stateful component functions. Choose file boundaries by cohesive responsibility and navigability, not one component per file. Preserve the existing shared-component public export convention.
+
+When explaining the architecture, begin with the components/features/scenes distinction, then explain how these composition rules operate within it. Do not substitute a generic layered component architecture.
 
 ## Preserve meaning when editing
 
