@@ -167,7 +167,7 @@
           "url": "https://gitlab.com/tgdp/templates/-/tree/main/terminology-system"
         }
       ],
-      "activation_description": "Use when a term is unclear, overloaded or used in conflicting ways; when onboarding to a codebase; when creating a glossary; or when deciding how a new concept should be named. Trace terms through code, schemas, tests, decisions, interfaces and documents, then record the meanings and unresolved differences. Helpful requests include what does this mean here, are these two concepts the same, and make a glossary for this project.",
+      "activation_description": "Use when a term is unclear, overloaded or conflicting, when onboarding to a codebase, when creating a glossary or when naming a new concept. Trace terms through code, schemas, tests, decisions, interfaces and documents, then record meanings and unresolved differences. Helpful requests include what does this mean here, are these concepts the same, and make a glossary for this project.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -188,7 +188,7 @@
         "after": "Keep checkout workflow state in its feature. Let the scene compose the feature with shared UI primitives.",
         "source_facts": "Checkout owns its workflow state. The shared button is a UI primitive, and scenes compose features."
       },
-      "source_basis": "The frontend playbook expresses [@pipewrk](https://github.com/pipewrk)'s feature-first architecture rules. Its guidance clarifies ownership and shared-component boundaries without changing the underlying engineering decisions.",
+      "source_basis": "The frontend playbook preserves Geekist's feature-first architecture and adds guidance on presentation, layout, UI copy, functional composition, JSX nesting and component colocation. These preferences retain the project's framework and existing decisions.",
       "reference": "placement-and-contracts.md",
       "sources": [
         {
@@ -200,7 +200,7 @@
           "url": "https://developers.google.com/style/jargon"
         }
       ],
-      "activation_description": "Use when reviewing or changing frontend architecture, feature and folder structure, scene composition, component ownership, shared UI or hooks. Helpful requests include where should this component live, is this feature boundary clear, review this screen architecture and what belongs in a shared component. Apply the Geekist feature-first rules while preserving the project's framework and existing decisions.",
+      "activation_description": "Use when reviewing or changing frontend architecture, feature structure, scene composition, presentational and stateful component boundaries, layout ownership, UI copy, JSX composition, shared UI or hooks. Common requests: where should this component live, is this feature boundary clear, or what belongs in a shared component? Preserve the project's framework and existing decisions.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -468,7 +468,7 @@
           "url": "https://github.com/theGeekist/skills"
         }
       ],
-      "activation_description": "Use for company, account, prospect, founder or LinkedIn research; commercial opportunity discovery; paid-work and partnership exploration; or investigating a possible content, documentation or engineering gap. Check current first-party and independent evidence alongside known CRM history, then prepare findings and useful conversation angles for personalised outreach."
+      "activation_description": "Use for company, account, prospect, founder or LinkedIn research, commercial opportunity discovery, paid-work or partnership exploration, and possible content, documentation or engineering gaps. Check current first-party and independent evidence alongside known CRM history, then prepare findings and useful conversation angles for personalised outreach."
     },
     "write-outreach": {
       "allow_implicit_invocation": null,
@@ -505,12 +505,12 @@
           "url": "https://github.com/theGeekist/skills/blob/main/skills/write-marketing-content/SKILL.md"
         }
       ],
-      "activation_description": "Use when drafting, editing or reviewing an email, LinkedIn DM, pitch, introduction, referral request, reconnection or follow-up to one person. Works for founder outreach, freelance and consulting enquiries, recruiting messages and professional relationship-building. Ground the message in what the author knows and wants to say; keep the voice natural and the ask appropriate."
+      "activation_description": "Use when drafting, editing or reviewing an email, LinkedIn DM, pitch, introduction, referral request, reconnection or follow-up to one person. Works for founder outreach, freelance and consulting enquiries, recruiting messages and professional relationship-building. Ground the message in what the author knows and wants to say. Keep the voice natural and the ask appropriate."
     },
     "readme-craft": {
       "title": "Readme Craft",
       "purpose": "Shape a clear, visual GitHub README that guides readers from first impression to first use.",
-      "when_to_use": "Generate and improve README files using a 3-tier layout strategy, GitHub-native formatting patterns, badge guidance, and a state-driven workflow. Use when the user says \"write a README\", \"generate a README\", \"create a README\", \"improve this README\", \"review my README\", \"make my README better\", \"add badges\", or \"fix my README layout\". For logo generation and comparison screenshots, Node.js 18+ and the npm packages listed in package.json power the bundled scripts; scripts/setup.sh installs those packages.",
+      "when_to_use": "Create, review or improve GitHub README files with progressive structure, native formatting, badges and visuals. Use for requests about README copy, structure, badges or layout. The bundled logo and screenshot scripts use Node.js 18+ and the npm packages listed in `package.json`. Run `scripts/setup.sh` to install those packages.",
       "example_request": "Use readme-craft to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {
@@ -809,7 +809,7 @@
     "general-writing": {
       "title": "General Writing",
       "purpose": "Edit prose for clarity, cadence and voice while preserving the writer's meaning.",
-      "when_to_use": "Edit drafts into clearer, sharper, more human prose while preserving the writer's meaning and personal voice, or audit prose for specific AI-slop patterns without rewriting it. Use for general writing, line editing, clarity and voice revisions, concision, directness, AI-sounding prose, or requests to detect whether writing reads like AI.",
+      "when_to_use": "Edit drafts into clearer, sharper, more human prose while preserving the writer's meaning and personal voice, or identify specific AI-writing patterns in a focused prose audit. Use for general writing, line editing, clarity and voice revisions, concision, directness, AI-sounding prose, or requests to assess whether writing reads like AI.",
       "example_request": "Use general-writing to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {
@@ -825,7 +825,7 @@
           "url": "https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/general-writing/SKILL.md"
         }
       ],
-      "activation_description": "Revise reports, summaries and project prose for clarity, voice and cadence; diagnose automated-sounding patterns.",
+      "activation_description": "Revise reports, summaries and project prose for clarity, voice and cadence. Diagnose automated-sounding patterns.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -839,7 +839,7 @@
     "non-autoregressive-writing-pass": {
       "title": "Non Autoregressive Writing Pass",
       "purpose": "Revise a completed draft's title, headings and transitions with the whole piece in view.",
-      "when_to_use": "Use when display text needs to match a finished argument; when an opening feels generic, abrupt or leads with an alternative before the point; when paragraphs read clearly on their own but fail to build; when a finished abstract needs a stronger first sentence; or when final sentences need to close one paragraph and prepare the next.",
+      "when_to_use": "Use when display text needs to match a finished argument, an opening feels generic or abrupt, or paragraphs read clearly alone but fail to build. Also use when a finished abstract needs a stronger first sentence or final sentences need to close one paragraph and prepare the next.",
       "example_request": "Use non-autoregressive-writing-pass to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {
@@ -899,7 +899,7 @@
     "better-usage": {
       "title": "Better Usage",
       "purpose": "Repair word choices that misstate the action or relationship.",
-      "when_to_use": "Use when prose is grammatical but a verb misstates its subject or object; when a claim or section appears to act; when vague personification hides a relationship; when an abstract process hides its actor or implies a review absent from the sources; or when a verb replacement still leaves a relation that needs a concrete intermediate noun.",
+      "when_to_use": "Use when prose is grammatical but a verb misstates its subject or object, a claim or section appears to act, vague personification hides a relationship, or an abstract process hides its actor or implies a review absent from the sources. Also use when a verb replacement still leaves a relation that needs a concrete intermediate.",
       "example_request": "Use better-usage to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {
@@ -929,7 +929,7 @@
     "academic-voice": {
       "title": "Academic Voice",
       "purpose": "Write research prose with precision, personality and care for the reader.",
-      "when_to_use": "Write or revise prose in the voice of a thoughtful, careful, precise academic who cares deeply about reader understanding and writes with personality and purpose. Use for research exposition, scholarly articles, textbook-style explanations, academic summaries, or drafts that should avoid corporate, LinkedIn, Reddit, and GitHub register.",
+      "when_to_use": "Write or revise prose in the voice of a thoughtful, careful, precise academic who cares deeply about reader understanding and writes with personality and purpose. Use for research exposition, scholarly articles, textbook-style explanations, academic summaries, or drafts for a scholarly register with reader-focused precision and personality.",
       "example_request": "Use academic-voice to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {
@@ -975,7 +975,7 @@
           "url": "https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/humanizer/SKILL.md"
         }
       ],
-      "activation_description": "Find automated-sounding patterns; revise prose for natural phrasing, claims, attribution and cadence.",
+      "activation_description": "Find automated-sounding patterns and revise prose for natural phrasing, claims, attribution and cadence.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -989,7 +989,7 @@
     "conversion-storytelling": {
       "title": "Conversion Storytelling",
       "purpose": "Shape product stories and proof for websites, pricing and onboarding flows.",
-      "when_to_use": "Shapes truthful product narratives, message maps, proof, and CTAs for websites, landing pages, pricing, checkout, onboarding, and app flows, and adapts approved stories to video, thumbnail, and social briefs. Use when a surface must move a qualified audience to a credible next action without losing SEO, accessibility, or truth.",
+      "when_to_use": "Build truthful product narratives, message maps, proof, and CTAs for websites, landing pages, pricing, checkout, onboarding, and app flows, and adapt approved stories to video, thumbnail, and social briefs. Use when a surface should guide a qualified audience to a credible next action while preserving SEO, accessibility, and truth.",
       "example_request": "Use conversion-storytelling to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {
@@ -1049,7 +1049,7 @@
     "bespoke": {
       "title": "Bespoke",
       "purpose": "Refine writing in the author's own voice.",
-      "when_to_use": "Act as Bespoke, a content refiner that builds writing from a specific person's real voice instead of generic prose. Use for LinkedIn posts, X/Threads, Substack articles, emails, or Slack messages when the person wants their own personality in the writing, says \"write in my voice,\" \"humanize this,\" \"make this sound like me,\" or hasn't defined a voice yet. Also usable as a file-mode or embedded-mode rewriter (Section 10). Opens with a short intake (Voice, Platform/Task, Audience, Intention) and asks only for what's missing; Voice is an explicit own-style-or-default choice, and own style requires a real writing sample of at least 100 words, not adjectives. Grounded in stylometric voice-fingerprinting, plain-style diagnostics (five pattern clusters covering promotional inflation, hedging, and mechanical uniformity alongside Orwell's four faults), formulaic-language research, and forensic content-analysis criteria for genuine versus fabricated detail, not a fixed list of banned phrases. Engagement tactics that require deceiving the reader are gated to disclosed contexts.",
+      "when_to_use": "Act as Bespoke, a content refiner that builds writing from a specific person's real voice. Use for LinkedIn posts, X/Threads, Substack articles, emails, or Slack messages when the person wants their own personality, asks to write in their voice or humanise a draft, or is defining a voice for the first time. It also works in file or embedded mode (Section 10). The intake covers Voice, Platform/Task, Audience, and Intention. It asks focused questions to gather missing context. The writer chooses their own style or a default. Own-style matching uses a real writing sample of at least 100 words. Its methods include stylometric voice-fingerprinting, plain-style diagnostics (five pattern clusters covering promotional inflation, hedging, and mechanical uniformity alongside Orwell's four faults), formulaic-language research, and forensic content-analysis criteria for genuine versus fabricated detail. It applies a contextual assessment across phrase patterns. Engagement tactics are scoped to disclosed contexts.",
       "example_request": "Use bespoke to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {
@@ -1065,7 +1065,7 @@
           "url": "https://github.com/blisse-code/bespoke/blob/92edcd70b121d13d52fbf6ed2cc1b813205e86ed/SKILL.md"
         }
       ],
-      "activation_description": "Profile a writer's voice from a 100+ word sample; shape LinkedIn, newsletter, email and Slack drafts.",
+      "activation_description": "Shape LinkedIn, newsletter, email and Slack drafts in a specific writer's voice, using a 100+ word sample for voice profiling.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1079,7 +1079,7 @@
     "work-humanizer": {
       "title": "Work Humanizer",
       "purpose": "Make work prose sound human while preserving every fact and commitment.",
-      "when_to_use": "Edit AI-sounding text so it reads like a careful person wrote it, without changing\nwhat it says or commits to. Built for work writing where the wording matters: sales\nand marketing copy, support replies, HR and legal letters, emails, docs, release\nnotes, posts, landing pages. Two modes. Rewrite: edit the text you are given.\nInterview: when a draft is AI-composed and thin, ask the writer 3-5 sharp questions\nand build the piece from their answers, in their words. Also writes from the\nwriter's own notes or a voice-memo transcript. Calibrated on measured differences\nbetween human and AI writing.",
+      "when_to_use": "Edit AI-sounding text into careful work prose while preserving its meaning and commitments. Built for work writing where the wording matters: sales\nand marketing copy, support replies, HR and legal letters, emails, docs, release\nnotes, posts, landing pages. Two modes. Rewrite: edit the text you are given.\nInterview: when a draft is AI-composed and thin, ask the writer 3-5 sharp questions\nand build the piece from their answers, in their words. Also writes from the\nwriter's own notes or a voice-memo transcript. Calibrated on measured differences\nbetween human and AI writing.",
       "example_request": "Use work-humanizer to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {
@@ -1100,7 +1100,7 @@
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
         "display_name": "Work Humanizer",
-        "short_description": "Humanise work prose without changing meaning",
+        "short_description": "Humanise work prose while preserving meaning",
         "default_prompt": "Use $work-humanizer for this task."
       },
       "allow_implicit_invocation": null,
@@ -1109,7 +1109,7 @@
     "copywriting": {
       "title": "Copywriting",
       "purpose": "Write or refine clear, persuasive website and product copy.",
-      "when_to_use": "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names the evidence that would unlock it. No AI tells like 'it's not X, it's Y' or 'no X, no Y, no Z'. For editing, see copy-editing. For emails, see emails. For the offer, see offers.",
+      "when_to_use": "When the user wants to write or revise page copy (homepage, landing, pricing, feature), or choose which headline, promise, or message to lead with. Diagnose the input first (blank brief, established voice, or point edit), then make the edit the task needs. Ground claims in evidence, and name the evidence needed to support a revised claim. Prefer direct, specific language and concrete promises. For editing, see copy-editing. For emails, see emails. For the offer, see offers.",
       "example_request": "Use copywriting to improve this work using its complete upstream guidance.",
       "expected_result": "An output shaped by the complete upstream instructions, source material and the task at hand.",
       "example": {

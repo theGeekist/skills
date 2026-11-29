@@ -16,6 +16,11 @@ Amber (watch):
 * duplicate hooks appearing across features,
 * imports begin reaching into feature internals,
 * onboarding feedback says “hard to find where behaviour lives”.
+* a layout container owns feature business logic;
+* user-facing UI copy sits inline in JSX;
+* stateful and presentational responsibilities are hard to distinguish;
+* JSX is nested three or more levels deep, which is a prompt to inspect composition rather than an automatic defect;
+* related stateful components are split across files without a useful ownership or navigation reason.
 
 Red (act now):
 
@@ -42,3 +47,6 @@ Standard responses:
 6. Split oversized features/scenes before they become team bottlenecks.
 7. Keep shared components free of feature workflow rules.
 8. Preserve package-readiness: stable imports, clean boundaries.
+9. Review presentational and stateful responsibilities, layout ownership, UI copy location and functional composition.
+10. Treat three or more JSX nesting levels as a composition review signal.
+11. Keep related stateful components together where useful; allow several related component functions in one file.

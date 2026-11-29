@@ -1,6 +1,6 @@
 ---
 name: humanizer
-description: "Find automated-sounding patterns; revise prose for natural phrasing, claims, attribution and cadence."
+description: "Find automated-sounding patterns and revise prose for natural phrasing, claims, attribution and cadence."
 license: MIT
 metadata:
   version: "2.15.0"

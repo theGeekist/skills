@@ -1,6 +1,6 @@
 ---
 name: general-writing
-description: "Revise reports, summaries and project prose for clarity, voice and cadence; diagnose automated-sounding patterns."
+description: "Revise reports, summaries and project prose for clarity, voice and cadence. Diagnose automated-sounding patterns."
 ---
 
 # General Writing

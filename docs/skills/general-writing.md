@@ -7,7 +7,7 @@ Edit prose for clarity, cadence and voice while preserving the writer's meaning.
 
 ## When to use it
 
-Edit drafts into clearer, sharper, more human prose while preserving the writer's meaning and personal voice, or audit prose for specific AI-slop patterns without rewriting it. Use for general writing, line editing, clarity and voice revisions, concision, directness, AI-sounding prose, or requests to detect whether writing reads like AI.
+Edit drafts into clearer, sharper, more human prose while preserving the writer's meaning and personal voice, or identify specific AI-writing patterns in a focused prose audit. Use for general writing, line editing, clarity and voice revisions, concision, directness, AI-sounding prose, or requests to assess whether writing reads like AI.
 
 Example request:
 

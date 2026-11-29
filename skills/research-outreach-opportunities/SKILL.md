@@ -1,6 +1,6 @@
 ---
 name: research-outreach-opportunities
-description: "Use for company, account, prospect, founder or LinkedIn research; commercial opportunity discovery; paid-work and partnership exploration; or investigating a possible content, documentation or engineering gap. Check current first-party and independent evidence alongside known CRM history, then prepare findings and useful conversation angles for personalised outreach."
+description: "Use for company, account, prospect, founder or LinkedIn research, commercial opportunity discovery, paid-work or partnership exploration, and possible content, documentation or engineering gaps. Check current first-party and independent evidence alongside known CRM history, then prepare findings and useful conversation angles for personalised outreach."
 ---
 
 # Research Outreach Opportunities

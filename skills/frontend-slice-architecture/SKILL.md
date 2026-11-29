@@ -1,6 +1,6 @@
 ---
 name: frontend-slice-architecture
-description: "Use when reviewing or changing frontend architecture, feature and folder structure, scene composition, component ownership, shared UI or hooks. Helpful requests include where should this component live, is this feature boundary clear, review this screen architecture and what belongs in a shared component. Apply the Geekist feature-first rules while preserving the project's framework and existing decisions."
+description: "Use when reviewing or changing frontend architecture, feature structure, scene composition, presentational and stateful component boundaries, layout ownership, UI copy, JSX composition, shared UI or hooks. Common requests: where should this component live, is this feature boundary clear, or what belongs in a shared component? Preserve the project's framework and existing decisions."
 license: MIT
 metadata:
   author: Geekist
@@ -39,6 +39,15 @@ A feature's **public surface**, or public application programming interface (API
 - Keep independently owned features as siblings. Organisational grouping directories are acceptable when they add no ownership or import boundary. When a feature contains a sub-feature, split them into siblings and coordinate through scenes, or a thin shared composition helper when truly cross-platform.
 - Scenes in `scenes/<platform>/` own pages, routes, layout and feature composition. Features expose capabilities; they do not directly coordinate other features.
 - Give each feature a clear public surface such as `index.ts`, `index.js`, package exports or the local equivalent. Treat its internals as private and block deep imports mechanically.
+
+## Separate presentation, layout and behaviour
+
+- Give presentational components and stateful or logical components distinct responsibilities. Presentational components render and compose UI. Stateful components own interaction state and feature logic.
+- Let layout containers drive layout and spatial composition. Keep business logic with the feature that owns it.
+- Keep user-facing UI copy in dictionaries and reference those entries from JSX. Text supplied directly by the server is an exception.
+- Prefer functional programming and composable functions when structuring UI behaviour.
+- Treat JSX nesting three or more levels deep as a signal to reconsider composition. Use judgement; the depth alone does not require a change.
+- Colocate related stateful components. Multiple component functions can live in one file when they belong together. One component per file is not inherently desirable.
 
 ## Share through repetition
 

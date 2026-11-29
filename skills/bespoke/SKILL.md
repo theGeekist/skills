@@ -1,6 +1,6 @@
 ---
 name: bespoke
-description: "Profile a writer's voice from a 100+ word sample; shape LinkedIn, newsletter, email and Slack drafts."
+description: "Shape LinkedIn, newsletter, email and Slack drafts in a specific writer's voice, using a 100+ word sample for voice profiling."
 license: MIT
 compatibility: any-agent
 metadata:

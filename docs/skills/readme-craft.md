@@ -7,7 +7,7 @@ Shape a clear, visual GitHub README that guides readers from first impression to
 
 ## When to use it
 
-Generate and improve README files using a 3-tier layout strategy, GitHub-native formatting patterns, badge guidance, and a state-driven workflow. Use when the user says "write a README", "generate a README", "create a README", "improve this README", "review my README", "make my README better", "add badges", or "fix my README layout". For logo generation and comparison screenshots, Node.js 18+ and the npm packages listed in package.json power the bundled scripts; scripts/setup.sh installs those packages.
+Create, review or improve GitHub README files with progressive structure, native formatting, badges and visuals. Use for requests about README copy, structure, badges or layout. The bundled logo and screenshot scripts use Node.js 18+ and the npm packages listed in `package.json`. Run `scripts/setup.sh` to install those packages.
 
 Example request:
 

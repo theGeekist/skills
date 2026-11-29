@@ -7,7 +7,7 @@ Repair word choices that misstate the action or relationship.
 
 ## When to use it
 
-Use when prose is grammatical but a verb misstates its subject or object; when a claim or section appears to act; when vague personification hides a relationship; when an abstract process hides its actor or implies a review absent from the sources; or when a verb replacement still leaves a relation that needs a concrete intermediate noun.
+Use when prose is grammatical but a verb misstates its subject or object, a claim or section appears to act, vague personification hides a relationship, or an abstract process hides its actor or implies a review absent from the sources. Also use when a verb replacement still leaves a relation that needs a concrete intermediate.
 
 Example request:
 
