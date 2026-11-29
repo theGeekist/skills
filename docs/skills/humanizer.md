@@ -52,7 +52,7 @@ Read the [complete skill instructions](../../skills/humanizer/SKILL.md) and [bun
 
 ## Practices behind this skill
 
-Upstream skill from msimchowitz/writing-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
+Upstream skill from msimchowitz/writing-skills; all 39 pattern definitions, examples and detection guidance are preserved verbatim in a bundled reference, while the entry point retains its workflow and links to that catalogue. Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [msimchowitz/writing-skills](https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/humanizer/SKILL.md)
 

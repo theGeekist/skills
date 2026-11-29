@@ -144,7 +144,9 @@
       "upstream": true
     },
     "humanizer": {
-      "references": [],
+      "references": [
+        "humanizer-pattern-catalogue.md"
+      ],
       "baseline": false,
       "upstream": true
     },

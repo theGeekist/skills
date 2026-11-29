@@ -967,7 +967,7 @@
         "after": "Use the skill's complete instructions to shape a specific, source-faithful result for its intended reader.",
         "source_facts": "Illustrative example; this entry records source and package review."
       },
-      "source_basis": "Upstream skill from msimchowitz/writing-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.",
+      "source_basis": "Upstream skill from msimchowitz/writing-skills; all 39 pattern definitions, examples and detection guidance are preserved verbatim in a bundled reference, while the entry point retains its workflow and links to that catalogue. Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.",
       "reference": "GEEKIST-UPSTREAM.md",
       "sources": [
         {

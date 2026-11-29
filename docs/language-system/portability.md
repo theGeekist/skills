@@ -85,11 +85,11 @@ uv sync --no-default-groups
 
 This smoke test is deliberately narrow: its authored prompts test the current descriptions with a deterministic lexical router. Its positive result is a reproducible metadata-routing baseline, not an estimate of live assistant accuracy. The unrelated prompts also show that this lexical driver can overselect from a broad skills catalogue. Ordinary real project requests, competing skills and no-skill cases are still needed to measure each host and model.
 
-The NVIDIA SkillEvaluator `harness-check` used here is version 1.2.1. It loads skill lists from versioned profiles and needs no API key or agent run. With the shorter catalogue, Claude Code loaded all 40 descriptions. Codex loaded 39 without a catalogue issue and flagged one long skill body separately:
+The NVIDIA SkillEvaluator `harness-check` used here is version 1.2.1. It loads skill lists from versioned profiles and needs no API key or agent run. With the shorter metadata catalogue, Claude Code loaded all 40 descriptions. Codex loaded 39 without a catalogue issue and flagged one long skill body separately. After the Humanizer restructure, a rerun loaded all 40 skills in both Codex and Claude Code with no skill-level findings:
 
 | Skill and harness | Finding | User-visible effect and available path |
 | --- | --- | --- |
-| `humanizer` in Codex | `SKILL.md` is 40,832 bytes (about 10,208 tokens). A shell read may keep only the beginning and end after roughly 10,000 tokens. | The middle of the guidance can be missing on an implicit shell-based load. An explicit `$humanizer` mention injects the complete file in the tested profile. The upstream body remains intact. |
+| `humanizer` in Codex | Resolved. `SKILL.md` is 9,861 bytes; all 39 pattern definitions, examples, detection guidance, false-positive safeguards and signs of human writing are preserved verbatim in a bundled reference. | The entry point directs comprehensive scans to the full catalogue. SkillEvaluator 1.2.1 now reports the skill loads in Codex and Claude Code with no skill-level findings. The package validator keeps the entry point under 16 KB. |
 | `gingiris-github-star-growth` and `storytelling-framework` in Claude Code | Currency values written as `$N` can be interpreted as positional argument placeholders. | Their local copies now write the same amounts with a `USD` prefix. The harness loads both without this finding; attribution records explain the small formatting adaptation. |
 
 ## Evidence boundary
