@@ -1,6 +1,6 @@
 ---
 name: copywriting
-description: "Write home, landing, pricing and feature page copy, from headlines to product offers."
+description: "Write, critique or sharpen homepage, landing, pricing and feature page copy. Choose the headline, promise and message that should lead."
 metadata:
   version: 2.3.6
 ---

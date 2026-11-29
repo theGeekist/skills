@@ -97,7 +97,7 @@
           "url": "https://adr.github.io/madr/"
         }
       ],
-      "activation_description": "Use when a task, review, plan, report, handoff or status update contains unknowns, untested assumptions, missing evidence, pending checks or unclear blockers. Turn phrases such as not proven, no evidence, unverified or still pending into the next useful check, the affected decision and work that can continue.",
+      "activation_description": "When evidence is incomplete, assumptions are untested or work is blocked, identify useful next checks, decisions affected and work that can continue.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -130,7 +130,7 @@
           "url": "https://developers.google.com/style/jargon"
         }
       ],
-      "activation_description": "Use when reviewing or changing backend architecture, package or folder structure, service boundaries, module ownership, APIs, cross-capability workflows or shared infrastructure. Helpful requests include where should this code live, what belongs in this module, review this backend structure and how should these services coordinate. Apply the Geekist capability-first rules while preserving the repository's stack and existing decisions.",
+      "activation_description": "Design or review backend architecture using Geekist's capability-first rules: service boundaries, modules, APIs, folder structure, shared code and orchestration.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -167,7 +167,7 @@
           "url": "https://gitlab.com/tgdp/templates/-/tree/main/terminology-system"
         }
       ],
-      "activation_description": "Use when a term is unclear, overloaded or conflicting, when onboarding to a codebase, when creating a glossary or when naming a new concept. Trace terms through code, schemas, tests, decisions, interfaces and documents, then record meanings and unresolved differences. Helpful requests include what does this mean here, are these concepts the same, and make a glossary for this project.",
+      "activation_description": "Clarify unfamiliar, overloaded or conflicting project terms, name new concepts or build a glossary from code, schemas, tests, decisions and documentation.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -200,7 +200,7 @@
           "url": "https://developers.google.com/style/jargon"
         }
       ],
-      "activation_description": "Use when reviewing or changing frontend architecture, feature structure, scene composition, presentational and stateful component boundaries, layout ownership, UI copy, JSX composition, shared UI or hooks. Common requests: where should this component live, is this feature boundary clear, or what belongs in a shared component? Preserve the project's framework and existing decisions.",
+      "activation_description": "Design or review frontend architecture using Geekist's feature-first rules: folders, scenes, component ownership, presentation, state, layout, JSX, UI copy and hooks.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -229,7 +229,7 @@
           "url": "https://adr.github.io/madr/"
         }
       ],
-      "activation_description": "Use when recording or explaining an architecture or technical decision: ADRs, decision notes, accepted options, trade-offs, alternatives, consequences or reconsideration criteria. Also use when someone asks why a design was chosen or wants the decision captured for future contributors. The result can be formal or lightweight.",
+      "activation_description": "Capture or explain why a technical or architecture decision was made. Write ADRs or lightweight decision notes with alternatives, trade-offs and consequences.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -266,7 +266,7 @@
           "url": "https://www.iso.org/standard/78907.html"
         }
       ],
-      "activation_description": "Use when someone asks to edit, review, proofread, tighten, polish, rewrite or improve prose. Works with drafts, READMEs, reports, research findings, implementation tasks, messages and documents, including a finishing pass after another skill has drafted them. Preserve the author's meaning and deliberate voice while improving clarity, flow, terminology and navigation.",
+      "activation_description": "Review, proofread or polish project writing, including READMEs, research, reports, tasks and messages. Improve clarity, terminology and flow while preserving meaning and voice.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -295,7 +295,7 @@
           "url": "https://gitlab.com/tgdp/templates/-/tree/main/how-to"
         }
       ],
-      "activation_description": "Use when turning a request, decision, defect, feature, research result or remediation finding into actionable work. Covers implementation tasks, tickets, GitHub issues, acceptance criteria, Gherkin scenarios, subtasks, execution plans, worker briefs, handoffs and follow-up actions. Make the expected behaviour, ownership, dependencies and validation clear enough for another person or agent to act.",
+      "activation_description": "Turn features, defects, decisions or research into actionable tickets, GitHub issues, acceptance criteria, Gherkin, subtasks, worker briefs and handoffs.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -324,7 +324,7 @@
           "url": "https://atlassian.design/foundations/content/voice-tone/"
         }
       ],
-      "activation_description": "Use when writing or reviewing UX copy, microcopy or text inside an app or website: buttons, labels, forms, field hints, validation, errors, empty and loading states, progress, success messages, dashboards, onboarding, tooltips and notifications. Ground each message in what the product actually does and make the next action clear.",
+      "activation_description": "Write or review UX copy and microcopy for app and website interfaces: buttons, labels, forms, errors, loading and empty states, onboarding and notifications.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -357,7 +357,7 @@
           "url": "https://developers.google.com/style/jargon"
         }
       ],
-      "activation_description": "Use when writing or improving product descriptions, value propositions, product positioning, README introductions, home or landing pages, portfolio narratives, launch announcements, newsletters or social posts. Also use when asked to make a product sound clearer, more compelling, interesting or memorable. Match the audience and support every product claim with source facts.",
+      "activation_description": "Make products easier to understand and more compelling. Write positioning, descriptions, README introductions, landing pages, launch copy, newsletters and social posts.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -390,7 +390,7 @@
           "url": "https://diataxis.fr/start-here/"
         }
       ],
-      "activation_description": "Use for general project writing whenever a request involves writing up, summarising, explaining or organising project information. Covers research notes, investigation findings, reports, meeting notes, project briefs, progress updates, postmortems, status summaries, technical context and other substantive prose. Choose a useful structure for the reader and combine with a specialist when that improves the result.",
+      "activation_description": "Use for general project writing whenever a request involves writing up, summarising or explaining research, notes, briefs, reports or updates. Combine skills when it improves the result.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -427,7 +427,7 @@
           "url": "https://arc42.org/overview/"
         }
       ],
-      "activation_description": "Use when someone asks to explain a codebase, system, API, integration, architecture or technical behaviour. Covers README files, developer onboarding, guides, tutorials, how-to material, architecture overviews, API references, technical specifications, research write-ups and spike findings. Organise detail around what the reader needs to understand or do.",
+      "activation_description": "Explain codebases, systems, APIs, integrations and technical behaviour. Write READMEs, onboarding guides, tutorials, architecture overviews, references and specifications.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -468,7 +468,7 @@
           "url": "https://github.com/theGeekist/skills"
         }
       ],
-      "activation_description": "Use for company, account, prospect, founder or LinkedIn research, commercial opportunity discovery, paid-work or partnership exploration, and possible content, documentation or engineering gaps. Check current first-party and independent evidence alongside known CRM history, then prepare findings and useful conversation angles for personalised outreach."
+      "activation_description": "Research companies, founders, prospects or LinkedIn contacts for paid work, partnerships or content and engineering opportunities. Use evidence and CRM history to find conversation angles."
     },
     "write-outreach": {
       "allow_implicit_invocation": null,
@@ -505,7 +505,7 @@
           "url": "https://github.com/theGeekist/skills/blob/main/skills/write-marketing-content/SKILL.md"
         }
       ],
-      "activation_description": "Use when drafting, editing or reviewing an email, LinkedIn DM, pitch, introduction, referral request, reconnection or follow-up to one person. Works for founder outreach, freelance and consulting enquiries, recruiting messages and professional relationship-building. Ground the message in what the author knows and wants to say. Keep the voice natural and the ask appropriate."
+      "activation_description": "Draft or refine one-to-one outreach: LinkedIn DMs, emails, introductions, pitches, referrals, reconnections and follow-ups for work, recruiting or partnerships."
     },
     "readme-craft": {
       "title": "Readme Craft",
@@ -526,7 +526,7 @@
           "url": "https://github.com/motiful/readme-craft/blob/7bcde93a01b4834eb5974fa457a0c241064c4429/SKILL.md"
         }
       ],
-      "activation_description": "Create GitHub READMEs with progressive structure, native formatting, badges and visuals.",
+      "activation_description": "Create or improve a GitHub README's layout, hierarchy, badges and visuals using progressive detail and GitHub-native formatting.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -556,7 +556,7 @@
           "url": "https://github.com/MJorgin/github-launch-studio/blob/a7d590818e2819bc83b8707f78cd0516b5b11654/SKILL.md"
         }
       ],
-      "activation_description": "Prepare GitHub launches with positioning, READMEs, demos, release notes and announcement copy.",
+      "activation_description": "Prepare a new open-source launch, major release or repository relaunch with positioning, README, demo assets, release notes and announcements.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -585,7 +585,7 @@
           "url": "https://github.com/marketingskills/open-source-growth/blob/bed1df081f9dd6908581fa4c68ff99b3762f3be3/skills/repo-growth-operator/SKILL.md"
         }
       ],
-      "activation_description": "Grow open-source repository discovery and adoption with metadata, demos, audits and launch work.",
+      "activation_description": "Grow an open-source repo's discovery, installs, contributors and adoption. Audit its positioning, README, install flow, demos, metadata and route to paid use.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -615,7 +615,7 @@
           "url": "https://github.com/marketingskills/open-source-growth/blob/bed1df081f9dd6908581fa4c68ff99b3762f3be3/skills/ecosystem-inclusion-operator/SKILL.md"
         }
       ],
-      "activation_description": "Find open-source directories, templates, examples and integrations for useful project contributions.",
+      "activation_description": "Grow open-source adoption through useful contributions to relevant awesome lists, directories, templates, examples and integrations. Find targets and prepare PRs.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -645,7 +645,7 @@
           "url": "https://github.com/adam-lagerhausen/b2b-marketing-skills/blob/cce10438ff2d011cb7ed1ac99023a862503f6e15/skills/positioning-messaging-framework/SKILL.md"
         }
       ],
-      "activation_description": "Build B2B positioning from customer insight, segments, alternatives, value and proof.",
+      "activation_description": "Develop B2B positioning and messaging from customer research, segmentation, competitive alternatives, differentiated value and supporting proof.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -675,7 +675,7 @@
           "url": "https://github.com/adam-lagerhausen/b2b-marketing-skills/blob/cce10438ff2d011cb7ed1ac99023a862503f6e15/skills/voice-of-customer-synthesis/SKILL.md"
         }
       ],
-      "activation_description": "Synthesize customer research into pains, triggers, jobs, alternatives, objections and messaging.",
+      "activation_description": "Turn customer interviews, transcripts, sales feedback and research into pains, buying triggers, jobs to be done, objections and exact language for messaging.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -705,7 +705,7 @@
           "url": "https://github.com/realjaymes/marketingagentskills/blob/cf3c48f1092caa66ca7391308c2e760216302f77/skills/portfolio-positioning/SKILL.md"
         }
       ],
-      "activation_description": "Build positioning and brand architecture for multi-product companies and product suites.",
+      "activation_description": "Position a product suite, align multiple products under a shared narrative or decide brand architecture, including a new product within an existing portfolio.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -735,7 +735,7 @@
           "url": "https://github.com/realjaymes/marketingagentskills/blob/cf3c48f1092caa66ca7391308c2e760216302f77/skills/storytelling-framework/SKILL.md"
         }
       ],
-      "activation_description": "Build product or brand stories from audience, value and proof for pitches, websites and launches.",
+      "activation_description": "Build a product, customer or brand storytelling framework for pitches, case studies, webinars or launches using StoryBrand or the Hero's Journey.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -765,7 +765,7 @@
           "url": "https://github.com/wondelai/skills/blob/c37678106e63ef1c5472d848fb3d8b8c5b33fafe/obviously-awesome/SKILL.md"
         }
       ],
-      "activation_description": "Position products by alternatives, unique strengths, best-fit customers and category.",
+      "activation_description": "Figure out how to position or reposition a product using April Dunford's framework: competitive alternatives, distinctive value, best-fit customers and category.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -795,7 +795,7 @@
           "url": "https://github.com/wondelai/skills/blob/c37678106e63ef1c5472d848fb3d8b8c5b33fafe/made-to-stick/SKILL.md"
         }
       ],
-      "activation_description": "Make messages memorable through simplicity, surprise, detail, credibility, emotion and story.",
+      "activation_description": "Make an idea, pitch, tagline or explanation clearer and more memorable using the SUCCESs framework. Help a message land with its audience.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -825,7 +825,7 @@
           "url": "https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/general-writing/SKILL.md"
         }
       ],
-      "activation_description": "Revise reports, summaries and project prose for clarity, voice and cadence. Diagnose automated-sounding patterns.",
+      "activation_description": "Edit, tighten or polish any prose for clarity, directness and personal voice without changing its meaning. Audit AI-sounding writing for specific patterns.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -855,7 +855,7 @@
           "url": "https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/non-autoregressive-writing-pass/SKILL.md"
         }
       ],
-      "activation_description": "Revise a complete draft’s title, headings, paragraph openings and transitions in a final structural pass.",
+      "activation_description": "Give a finished draft a final structural edit: align its title, abstract, headings, paragraph openings, transitions and endings with the complete argument.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -885,7 +885,7 @@
           "url": "https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/writing-cadence/SKILL.md"
         }
       ],
-      "activation_description": "Diagnose and revise sentence rhythm, repeated openings and uniform lengths in mechanical prose.",
+      "activation_description": "Improve prose that sounds choppy, monotonous or mechanical. Diagnose sentence rhythm, repeated openings, uniform lengths and formulaic contrasts.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -915,7 +915,7 @@
           "url": "https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/better-usage/SKILL.md"
         }
       ],
-      "activation_description": "Fix semantically mismatched words in grammatical prose, especially verbs, subjects, objects and claims.",
+      "activation_description": "Fix wording that sounds grammatical but means the wrong thing: mismatched verbs and subjects, vague relationships or claims that misstate the facts.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -945,7 +945,7 @@
           "url": "https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/academic-voice/SKILL.md"
         }
       ],
-      "activation_description": "Write precise academic prose for research, journal articles, textbooks and scholarly summaries.",
+      "activation_description": "Write or revise research, scholarly articles, textbooks and explanations in a precise, thoughtful academic voice that puts reader understanding first.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -975,7 +975,7 @@
           "url": "https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/humanizer/SKILL.md"
         }
       ],
-      "activation_description": "Find automated-sounding patterns and revise prose for natural phrasing, claims, attribution and cadence.",
+      "activation_description": "Find and remove signs of AI-generated writing. Make prose sound human and natural while preserving facts, meaning and the intended voice.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1005,7 +1005,7 @@
           "url": "https://github.com/hridoy43/agent-skills/blob/966b696aaa1873421f9f0b901e03f647906c48d0/skills/conversion-storytelling/SKILL.md"
         }
       ],
-      "activation_description": "Shape truthful product stories, message maps, proof and calls to action for pricing, onboarding and launches.",
+      "activation_description": "Turn product facts into a persuasive customer journey with messages, proof and calls to action across websites, pricing, checkout, onboarding and campaigns.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1035,7 +1035,7 @@
           "url": "https://github.com/hridoy43/agent-skills/blob/966b696aaa1873421f9f0b901e03f647906c48d0/skills/github-readme-and-profile-writing/SKILL.md"
         }
       ],
-      "activation_description": "Improve GitHub READMEs and profiles with positioning, setup, quick starts and visual proof.",
+      "activation_description": "Write, audit or rewrite project, skill, organisation and personal GitHub READMEs. Clarify positioning, installation, quick starts and visual proof.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1065,7 +1065,7 @@
           "url": "https://github.com/blisse-code/bespoke/blob/92edcd70b121d13d52fbf6ed2cc1b813205e86ed/SKILL.md"
         }
       ],
-      "activation_description": "Shape LinkedIn, newsletter, email and Slack drafts in a specific writer's voice, using a 100+ word sample for voice profiling.",
+      "activation_description": "Write in my voice or make a draft sound like a particular person. Learn their style from real writing samples for posts, newsletters, messages and emails.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1095,7 +1095,7 @@
           "url": "https://github.com/phuryn/work-humanizer/blob/0a9065791d021f3dda695f3887cb2ae4c0eacbcf/skills/work-humanizer/SKILL.md"
         }
       ],
-      "activation_description": "Rewrite marketing, support, HR, legal, email and release copy in a natural voice while preserving facts.",
+      "activation_description": "Humanise professional writing without changing facts or commitments. Rewrite work emails, support, HR, legal and marketing copy or build a draft from the author's notes or answers.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1125,7 +1125,7 @@
           "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/copywriting/SKILL.md"
         }
       ],
-      "activation_description": "Write home, landing, pricing and feature page copy, from headlines to product offers.",
+      "activation_description": "Write, critique or sharpen homepage, landing, pricing and feature page copy. Choose the headline, promise and message that should lead.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1155,7 +1155,7 @@
           "url": "https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/product-marketing/SKILL.md"
         }
       ],
-      "activation_description": "Create product-marketing context for audience, positioning, competitors, customer language and voice.",
+      "activation_description": "Create or update .agents/product-marketing.md, the shared marketing context for audience (ICP), positioning, competitors, customer language and brand voice.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1185,7 +1185,7 @@
           "url": "https://github.com/Gingiris-1031/gingiris-skills/blob/d22f7ae693568981b4a254b9469256c4b9e0e1b9/skills/developer-marketing-playbook/SKILL.md"
         }
       ],
-      "activation_description": "Plan dev-tool marketing through DevRel, technical content, API experience, community and hackathons.",
+      "activation_description": "Reach developers and grow adoption of APIs and developer tools through DevRel, documentation, technical content, developer experience, communities and hackathons.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1215,7 +1215,7 @@
           "url": "https://github.com/Gingiris-1031/gingiris-skills/blob/d22f7ae693568981b4a254b9469256c4b9e0e1b9/skills/gingiris-github-star-growth/SKILL.md"
         }
       ],
-      "activation_description": "Plan sustained GitHub star growth through content, events, community, contributors and ambassadors.",
+      "activation_description": "Build sustained GitHub star growth through content, events, community, contributor programmes and ambassadors.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1245,7 +1245,7 @@
           "url": "https://github.com/Infrasity-Labs/dev-gtm-claude-skills/blob/a9fe6aa9de4c86a64d9d2a216b42bdba74c2aa30/.claude/skills/product-strategist/SKILL.md"
         }
       ],
-      "activation_description": "Plan product strategy with quarterly OKRs, roadmaps, competitive reviews, vision and team goals.",
+      "activation_description": "Set product vision, goals, OKRs, KPIs and roadmap priorities. Support quarterly planning, competitive analysis and product team structure.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1275,7 +1275,7 @@
           "url": "https://github.com/alex-kashkarov/skills/blob/c83409df59e0382201bd75940e850e537594b15d/Skills/landing-page-architect/SKILL.md"
         }
       ],
-      "activation_description": "Create landing pages with offer, audience, proof and calls to action for pricing, demos and waitlists.",
+      "activation_description": "Create or audit a landing page, diagnose conversion problems and improve its structure, hero, offer, proof, pricing, FAQ and calls to action.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",
@@ -1305,7 +1305,7 @@
           "url": "https://github.com/Prajeevan/copywriting-skill/blob/fcce41e3a3617beca31e7a534c9db13502e2d97d/skills/copywriting/SKILL.md"
         }
       ],
-      "activation_description": "Write direct-response ads, landing pages, email and sales pages with a clear hook, proof and offer.",
+      "activation_description": "Write or sharpen persuasive ads, emails, sales pages, product descriptions and video scripts. Craft hooks, offers and calls to action that convert.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",

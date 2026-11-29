@@ -1,6 +1,6 @@
 ---
 name: readme-craft
-description: "Create GitHub READMEs with progressive structure, native formatting, badges and visuals."
+description: "Create or improve a GitHub README's layout, hierarchy, badges and visuals using progressive detail and GitHub-native formatting."
 license: MIT
 metadata:
   author: motiful

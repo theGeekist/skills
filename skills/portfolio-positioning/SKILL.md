@@ -1,6 +1,6 @@
 ---
 name: portfolio-positioning
-description: "Build positioning and brand architecture for multi-product companies and product suites."
+description: "Position a product suite, align multiple products under a shared narrative or decide brand architecture, including a new product within an existing portfolio."
 version: "1.0.0"
 argument-hint: "[architect | diagnose | launch] [company name]"
 ---

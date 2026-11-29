@@ -294,6 +294,175 @@
         "write-outreach",
         "research-outreach-opportunities"
       ]
+    },
+    {
+      "id": "organic-ai-tone",
+      "prompt": "This sounds like ChatGPT wrote it. Can you make it sound like a person?",
+      "primary": [
+        "humanizer",
+        "general-writing"
+      ],
+      "allowed_companions": [
+        "writing-cadence",
+        "better-usage"
+      ],
+      "reject": []
+    },
+    {
+      "id": "organic-personal-voice",
+      "prompt": "Here's something I wrote last week. Make this new draft sound more like me.",
+      "primary": [
+        "bespoke"
+      ],
+      "allowed_companions": [
+        "general-writing",
+        "humanizer"
+      ],
+      "reject": []
+    },
+    {
+      "id": "organic-product-confusion",
+      "prompt": "People keep asking what our product actually does. How can we explain it so they remember?",
+      "primary": [
+        "obviously-awesome",
+        "made-to-stick",
+        "write-marketing-content"
+      ],
+      "allowed_companions": [
+        "positioning-messaging-framework",
+        "storytelling-framework"
+      ],
+      "reject": []
+    },
+    {
+      "id": "organic-readme-appeal",
+      "prompt": "Our README works, but nobody seems tempted to try the project. Can we make it more enticing?",
+      "primary": [
+        "readme-craft",
+        "github-readme-and-profile-writing",
+        "write-marketing-content"
+      ],
+      "allowed_companions": [
+        "repo-growth-operator",
+        "review-project-language"
+      ],
+      "reject": []
+    },
+    {
+      "id": "organic-disconnected-report",
+      "prompt": "The report reads like a pile of disconnected observations, even though the facts are right. Can you make the argument flow?",
+      "primary": [
+        "non-autoregressive-writing-pass",
+        "general-writing",
+        "review-project-language"
+      ],
+      "allowed_companions": [
+        "writing-cadence",
+        "humanizer"
+      ],
+      "reject": []
+    },
+    {
+      "id": "organic-uncertainty",
+      "prompt": "We haven't checked whether this works on the second provider. What can we still do while that's pending?",
+      "primary": [
+        "advance-with-uncertainty"
+      ],
+      "allowed_companions": [
+        "write-implementation-tasks"
+      ],
+      "reject": []
+    },
+    {
+      "id": "organic-jsx-logic",
+      "prompt": "Why is all this business logic inside my JSX? The components are getting impossibly nested.",
+      "primary": [
+        "frontend-slice-architecture"
+      ],
+      "allowed_companions": [
+        "review-project-language"
+      ],
+      "reject": [
+        "backend-slice-architecture"
+      ]
+    },
+    {
+      "id": "organic-interface-state",
+      "prompt": "The upload failed, but the user's original file is still there. What should we say on the screen?",
+      "primary": [
+        "write-interface-content"
+      ],
+      "allowed_companions": [],
+      "reject": [
+        "write-marketing-content"
+      ]
+    },
+    {
+      "id": "organic-work-commitment",
+      "prompt": "This support reply sounds robotic. Make it warmer, but don't promise a refund or change our stated policy.",
+      "primary": [
+        "work-humanizer",
+        "general-writing"
+      ],
+      "allowed_companions": [
+        "humanizer"
+      ],
+      "reject": [
+        "write-marketing-content"
+      ]
+    },
+    {
+      "id": "organic-compose",
+      "prompt": "Explain how a new contributor can install our CLI, then make the README introduction compelling without adding unsupported claims.",
+      "primary": [
+        "write-technical-documentation",
+        "github-readme-and-profile-writing",
+        "readme-craft",
+        "write-marketing-content"
+      ],
+      "allowed_companions": [
+        "general-writing",
+        "review-project-language"
+      ],
+      "reject": []
+    },
+    {
+      "id": "organic-control-time",
+      "prompt": "What time is it in Kyoto?",
+      "primary": [],
+      "allowed_companions": [],
+      "reject": [
+        "write-interface-content"
+      ]
+    },
+    {
+      "id": "organic-control-fact",
+      "prompt": "Who wrote Middlemarch?",
+      "primary": [],
+      "allowed_companions": [],
+      "reject": [
+        "write-interface-content",
+        "academic-voice"
+      ]
+    },
+    {
+      "id": "organic-control-conversion",
+      "prompt": "Convert 22 degrees Celsius to Fahrenheit.",
+      "primary": [],
+      "allowed_companions": [],
+      "reject": [
+        "write-interface-content"
+      ]
+    },
+    {
+      "id": "organic-control-simple-code",
+      "prompt": "What does Array.prototype.map return in JavaScript?",
+      "primary": [],
+      "allowed_companions": [],
+      "reject": [
+        "write-technical-documentation",
+        "frontend-slice-architecture"
+      ]
     }
   ]
 }

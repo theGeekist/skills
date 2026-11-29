@@ -1,6 +1,6 @@
 ---
 name: landing-page-architect
-description: "Create landing pages with offer, audience, proof and calls to action for pricing, demos and waitlists."
+description: "Create or audit a landing page, diagnose conversion problems and improve its structure, hero, offer, proof, pricing, FAQ and calls to action."
 ---
 
 # Landing Page Architect

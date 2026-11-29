@@ -1,6 +1,6 @@
 ---
 name: humanizer
-description: "Find automated-sounding patterns and revise prose for natural phrasing, claims, attribution and cadence."
+description: "Find and remove signs of AI-generated writing. Make prose sound human and natural while preserving facts, meaning and the intended voice."
 license: MIT
 metadata:
   version: "2.15.0"

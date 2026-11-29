@@ -1,6 +1,6 @@
 ---
 name: voice-of-customer-synthesis
-description: "Synthesize customer research into pains, triggers, jobs, alternatives, objections and messaging."
+description: "Turn customer interviews, transcripts, sales feedback and research into pains, buying triggers, jobs to be done, objections and exact language for messaging."
 ---
 
 # Voice of Customer Synthesis

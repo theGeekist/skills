@@ -1,6 +1,6 @@
 ---
 name: "product-strategist"
-description: "Plan product strategy with quarterly OKRs, roadmaps, competitive reviews, vision and team goals."
+description: "Set product vision, goals, OKRs, KPIs and roadmap priorities. Support quarterly planning, competitive analysis and product team structure."
 ---
 
 # Product Strategist

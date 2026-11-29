@@ -1,6 +1,6 @@
 ---
 name: establish-project-language
-description: "Use when a term is unclear, overloaded or conflicting, when onboarding to a codebase, when creating a glossary or when naming a new concept. Trace terms through code, schemas, tests, decisions, interfaces and documents, then record meanings and unresolved differences. Helpful requests include what does this mean here, are these concepts the same, and make a glossary for this project."
+description: "Clarify unfamiliar, overloaded or conflicting project terms, name new concepts or build a glossary from code, schemas, tests, decisions and documentation."
 ---
 
 # Establish project language

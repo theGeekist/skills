@@ -1,6 +1,6 @@
 ---
 name: work-humanizer
-description: "Rewrite marketing, support, HR, legal, email and release copy in a natural voice while preserving facts."
+description: "Humanise professional writing without changing facts or commitments. Rewrite work emails, support, HR, legal and marketing copy or build a draft from the author's notes or answers."
 ---
 
 # work-humanizer

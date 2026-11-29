@@ -1,6 +1,6 @@
 ---
 name: non-autoregressive-writing-pass
-description: "Revise a complete draft’s title, headings, paragraph openings and transitions in a final structural pass."
+description: "Give a finished draft a final structural edit: align its title, abstract, headings, paragraph openings, transitions and endings with the complete argument."
 ---
 
 # Non-Autoregressive Writing Pass

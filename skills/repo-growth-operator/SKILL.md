@@ -1,6 +1,6 @@
 ---
 name: repo-growth-operator
-description: "Grow open-source repository discovery and adoption with metadata, demos, audits and launch work."
+description: "Grow an open-source repo's discovery, installs, contributors and adoption. Audit its positioning, README, install flow, demos, metadata and route to paid use."
 ---
 
 # Repo Growth Operator

@@ -1,6 +1,6 @@
 ---
 name: conversion-storytelling
-description: "Shape truthful product stories, message maps, proof and calls to action for pricing, onboarding and launches."
+description: "Turn product facts into a persuasive customer journey with messages, proof and calls to action across websites, pricing, checkout, onboarding and campaigns."
 ---
 
 # Conversion Storytelling

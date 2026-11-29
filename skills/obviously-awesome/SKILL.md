@@ -1,6 +1,6 @@
 ---
 name: obviously-awesome
-description: "Position products by alternatives, unique strengths, best-fit customers and category."
+description: "Figure out how to position or reposition a product using April Dunford's framework: competitive alternatives, distinctive value, best-fit customers and category."
 license: MIT
 metadata:
   author: wondelai

@@ -1,6 +1,6 @@
 ---
 name: positioning-messaging-framework
-description: "Build B2B positioning from customer insight, segments, alternatives, value and proof."
+description: "Develop B2B positioning and messaging from customer research, segmentation, competitive alternatives, differentiated value and supporting proof."
 ---
 
 # Positioning Messaging Framework

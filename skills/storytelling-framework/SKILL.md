@@ -1,6 +1,6 @@
 ---
 name: storytelling-framework
-description: "Build product or brand stories from audience, value and proof for pitches, websites and launches."
+description: "Build a product, customer or brand storytelling framework for pitches, case studies, webinars or launches using StoryBrand or the Hero's Journey."
 version: "1.0.0"
 argument-hint: "[product or brand name]"
 ---

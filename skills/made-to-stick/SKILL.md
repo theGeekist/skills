@@ -1,6 +1,6 @@
 ---
 name: made-to-stick
-description: "Make messages memorable through simplicity, surprise, detail, credibility, emotion and story."
+description: "Make an idea, pitch, tagline or explanation clearer and more memorable using the SUCCESs framework. Help a message land with its audience."
 license: MIT
 metadata:
   author: wondelai

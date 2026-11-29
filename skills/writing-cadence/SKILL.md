@@ -1,6 +1,6 @@
 ---
 name: writing-cadence
-description: "Diagnose and revise sentence rhythm, repeated openings and uniform lengths in mechanical prose."
+description: "Improve prose that sounds choppy, monotonous or mechanical. Diagnose sentence rhythm, repeated openings, uniform lengths and formulaic contrasts."
 ---
 
 # Writing Cadence

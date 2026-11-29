@@ -1,6 +1,6 @@
 ---
 name: gingiris-github-star-growth
-description: "Plan sustained GitHub star growth through content, events, community, contributors and ambassadors."
+description: "Build sustained GitHub star growth through content, events, community, contributor programmes and ambassadors."
 when_to_use: |
   Use this skill when you need to: sustain monthly GitHub star growth (300+/month), build
   contributor and ambassador systems, operate developer community content rhythm, or scale

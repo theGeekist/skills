@@ -1,6 +1,6 @@
 ---
 name: product-marketing
-description: "Create product-marketing context for audience, positioning, competitors, customer language and voice."
+description: "Create or update .agents/product-marketing.md, the shared marketing context for audience (ICP), positioning, competitors, customer language and brand voice."
 metadata:
   version: 2.2.3
 ---

@@ -1,6 +1,6 @@
 ---
 name: academic-voice
-description: "Write precise academic prose for research, journal articles, textbooks and scholarly summaries."
+description: "Write or revise research, scholarly articles, textbooks and explanations in a precise, thoughtful academic voice that puts reader understanding first."
 ---
 
 # Academic Voice

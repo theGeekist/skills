@@ -1,6 +1,6 @@
 ---
 name: record-architecture-decisions
-description: "Use when recording or explaining an architecture or technical decision: ADRs, decision notes, accepted options, trade-offs, alternatives, consequences or reconsideration criteria. Also use when someone asks why a design was chosen or wants the decision captured for future contributors. The result can be formal or lightweight."
+description: "Capture or explain why a technical or architecture decision was made. Write ADRs or lightweight decision notes with alternatives, trade-offs and consequences."
 ---
 
 # Record architecture decisions

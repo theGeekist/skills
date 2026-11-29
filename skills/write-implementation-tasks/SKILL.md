@@ -1,6 +1,6 @@
 ---
 name: write-implementation-tasks
-description: "Use when turning a request, decision, defect, feature, research result or remediation finding into actionable work. Covers implementation tasks, tickets, GitHub issues, acceptance criteria, Gherkin scenarios, subtasks, execution plans, worker briefs, handoffs and follow-up actions. Make the expected behaviour, ownership, dependencies and validation clear enough for another person or agent to act."
+description: "Turn features, defects, decisions or research into actionable tickets, GitHub issues, acceptance criteria, Gherkin, subtasks, worker briefs and handoffs."
 ---
 
 # Write implementation tasks

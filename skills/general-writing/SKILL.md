@@ -1,6 +1,6 @@
 ---
 name: general-writing
-description: "Revise reports, summaries and project prose for clarity, voice and cadence. Diagnose automated-sounding patterns."
+description: "Edit, tighten or polish any prose for clarity, directness and personal voice without changing its meaning. Audit AI-sounding writing for specific patterns."
 ---
 
 # General Writing

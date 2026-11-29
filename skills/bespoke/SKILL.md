@@ -1,6 +1,6 @@
 ---
 name: bespoke
-description: "Shape LinkedIn, newsletter, email and Slack drafts in a specific writer's voice, using a 100+ word sample for voice profiling."
+description: "Write in my voice or make a draft sound like a particular person. Learn their style from real writing samples for posts, newsletters, messages and emails."
 license: MIT
 compatibility: any-agent
 metadata:

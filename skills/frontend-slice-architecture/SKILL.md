@@ -1,6 +1,6 @@
 ---
 name: frontend-slice-architecture
-description: "Use when reviewing or changing frontend architecture, feature structure, scene composition, presentational and stateful component boundaries, layout ownership, UI copy, JSX composition, shared UI or hooks. Common requests: where should this component live, is this feature boundary clear, or what belongs in a shared component? Preserve the project's framework and existing decisions."
+description: "Design or review frontend architecture using Geekist's feature-first rules: folders, scenes, component ownership, presentation, state, layout, JSX, UI copy and hooks."
 license: MIT
 metadata:
   author: Geekist

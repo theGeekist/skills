@@ -1,6 +1,6 @@
 ---
 name: direct-response-copywriting
-description: "Write direct-response ads, landing pages, email and sales pages with a clear hook, proof and offer."
+description: "Write or sharpen persuasive ads, emails, sales pages, product descriptions and video scripts. Craft hooks, offers and calls to action that convert."
 ---
 
 # Copywriting

@@ -1,6 +1,6 @@
 ---
 name: ecosystem-inclusion-operator
-description: "Find open-source directories, templates, examples and integrations for useful project contributions."
+description: "Grow open-source adoption through useful contributions to relevant awesome lists, directories, templates, examples and integrations. Find targets and prepare PRs."
 ---
 
 # Ecosystem Inclusion Operator

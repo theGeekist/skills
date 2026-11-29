@@ -1,6 +1,6 @@
 ---
 name: better-usage
-description: "Fix semantically mismatched words in grammatical prose, especially verbs, subjects, objects and claims."
+description: "Fix wording that sounds grammatical but means the wrong thing: mismatched verbs and subjects, vague relationships or claims that misstate the facts."
 ---
 
 # Better Usage

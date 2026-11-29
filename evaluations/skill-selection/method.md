@@ -15,6 +15,13 @@ assessment fields. Give fresh-context responders that input, and require a
 choice of primary skill, optional companions or none. Preserve the exact input
 and raw output. Score afterward against the retained assessment criteria.
 
+For the `organic-*` cases, `primary` lists acceptable alternative primary skills,
+not a mandatory set to load. A listed primary may also be a companion when
+another acceptable primary is chosen. `allowed_companions` lists additional
+relevant options. An empty `primary` represents a request needing no skill.
+Preserve the actual choices and assess useful combinations rather than enforcing
+one winner. The earlier 24 cases retain their existing assessment criteria.
+
 For behaviour and loading, copy the complete collection into a unique isolated
 run directory. Generate a catalogue containing names, descriptions and the local
 paths to their instructions. Provide one ordinary marketing or decision-record

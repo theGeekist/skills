@@ -1,6 +1,6 @@
 ---
 name: github-launch-studio
-description: "Prepare GitHub launches with positioning, READMEs, demos, release notes and announcement copy."
+description: "Prepare a new open-source launch, major release or repository relaunch with positioning, README, demo assets, release notes and announcements."
 metadata:
   short-description: Launch-ready GitHub repository studio
 ---

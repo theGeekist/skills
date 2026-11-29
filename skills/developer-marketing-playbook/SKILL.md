@@ -1,6 +1,6 @@
 ---
 name: developer-marketing-playbook
-description: "Plan dev-tool marketing through DevRel, technical content, API experience, community and hackathons."
+description: "Reach developers and grow adoption of APIs and developer tools through DevRel, documentation, technical content, developer experience, communities and hackathons."
 source: https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/developer-marketing-playbook
 tags:
   - developer-marketing
