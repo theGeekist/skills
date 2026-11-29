@@ -1,6 +1,6 @@
 ---
 name: portfolio-positioning
-description: "Creates positioning, messaging, and brand architecture frameworks for multi-product companies. Use when the user wants to 'position a product suite,' 'multi-product positioning,' 'portfolio positioning,' 'brand architecture,' 'core narrative,' 'house of brands vs branded house,' 'product portfolio messaging,' 'launch a second product,' 'launch a new product into our suite,' 'audit our portfolio messaging,' or 'are our products fighting each other.' Sits above product-positioning and product-messaging in the hierarchy. Forces a brand architecture decision first, then builds the layered framework that single-product skills run inside of."
+description: "Build positioning and brand architecture for multi-product companies and product suites."
 version: "1.0.0"
 argument-hint: "[architect | diagnose | launch] [company name]"
 ---

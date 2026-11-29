@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/copywriting/SKILL.md) and [b
 
 ## Practices behind this skill
 
-Upstream skill from coreyhaines31/marketingskills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from coreyhaines31/marketingskills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/copywriting/SKILL.md)
 

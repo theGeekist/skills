@@ -1,6 +1,6 @@
 ---
 name: storytelling-framework
-description: "Builds a complete product or brand storytelling framework, adaptable to B2B, B2C, and hybrid businesses. Use when the user wants a 'storytelling framework,' 'brand story,' 'product story,' 'customer story,' 'narrative framework,' 'story framework,' asks to 'tell our story,' or references StoryBrand, the Hero's Journey, or a strategic narrative for a pitch/webinar/case study."
+description: "Build product or brand stories from audience, value and proof for pitches, websites and launches."
 version: "1.0.0"
 argument-hint: "[product or brand name]"
 ---
@@ -41,7 +41,7 @@ Gather this context (ask if not provided):
 
 StoryBrand's SB7, Andy Raskin's strategic narrative, Nancy Duarte's Sparkline, and the Hero's Journey all describe the same underlying shape: a hero in a stuck state, wants something, hits a problem they can't solve alone, meets a guide, gets a plan, acts, and either transforms or doesn't. They differ mainly in which parts they emphasize and what output they're built for (StoryBrand for web copy, Raskin for enterprise sales decks, Duarte for live presentations).
 
-Rather than pick one, this skill runs a single **12-part story engine** that is a superset of all of them, then compresses that engine into the right shape for whatever the story needs to become (see Output Modes). This is why the same framework works for a $9 consumer app and a $200K enterprise contract: the engine doesn't change, only how much weight each part carries and how far it gets compressed.
+Rather than pick one, this skill runs a single **12-part story engine** that is a superset of all of them, then compresses that engine into the right shape for whatever the story needs to become (see Output Modes). This is why the same framework works for a USD 9 consumer app and a USD 200K enterprise contract: the engine doesn't change, only how much weight each part carries and how far it gets compressed.
 
 ---
 

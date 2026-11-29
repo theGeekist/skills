@@ -1,6 +1,6 @@
 ---
 name: voice-of-customer-synthesis
-description: "Turn customer notes, call transcripts, sales feedback, and research into PMM-ready voice-of-customer inputs: pains, triggers, status quo, JTBD, exact language, objections, proof, and messaging implications."
+description: "Synthesize customer research into pains, triggers, jobs, alternatives, objections and messaging."
 ---
 
 # Voice of Customer Synthesis

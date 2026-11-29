@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/bespoke/SKILL.md) and [bundl
 
 ## Practices behind this skill
 
-Upstream skill from blisse-code/bespoke; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from blisse-code/bespoke; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [blisse-code/bespoke](https://github.com/blisse-code/bespoke/blob/92edcd70b121d13d52fbf6ed2cc1b813205e86ed/SKILL.md)
 

@@ -1,12 +1,6 @@
 ---
 name: ecosystem-inclusion-operator
-description: >-
-  Find relevant open-source ecosystems, directories, awesome lists, templates,
-  examples, and integration repos where a project genuinely belongs. Score
-  targets, prepare useful PRs, open issues or PRs, and maintain a durable
-  progress log so the workflow can continue through repeated /loop runs. Use
-  when the user wants to grow an open-source repo through ethical ecosystem
-  inclusion.
+description: "Find open-source directories, templates, examples and integrations for useful project contributions."
 ---
 
 # Ecosystem Inclusion Operator

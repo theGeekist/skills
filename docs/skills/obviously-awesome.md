@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/obviously-awesome/SKILL.md) 
 
 ## Practices behind this skill
 
-Upstream skill from wondelai/skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from wondelai/skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [wondelai/skills](https://github.com/wondelai/skills/blob/c37678106e63ef1c5472d848fb3d8b8c5b33fafe/obviously-awesome/SKILL.md)
 

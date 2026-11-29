@@ -63,6 +63,35 @@ The nearest lexical pairs are backend/frontend (rival ratios 0.52/0.56), marketi
 
 [Raw results and source hashes](../../evaluations/portability/offline-manifest.json) identify the exact skill files analysed. The first snapshot is retained separately under `evaluations/portability/initial/`; the final run follows the task-description boundary refinement. This offline analysis made no model calls or native client probes. Native activation is outside the recorded result.
 
+## Full-catalogue discovery remediation
+
+On 29 November 2026, NVIDIA SkillEvaluator [`harness-check`](https://github.com/NVIDIA/SkillEvaluator) showed that the 40 descriptions totalled 17,385 characters. Its Codex and Claude Code profiles reported that their roughly 8,000-character startup budgets could shorten or omit entries. After the metadata changes, the catalogue totals 7,527 characters. Both profiles retain full descriptions for all 40 skills. The profile check is a compatibility simulation; it does not run either agent or establish which skill a live model selects. The [Agent Skills specification](https://agentskills.io/specification) also sets a 1,024-character maximum for each description, which all 40 satisfy.
+
+Google's Apache-2.0 [`skill-reach`](https://github.com/google/skill-reach) was also run from commit `6568a12173d4b91c79e3d3844cdfa469f851e5da`. Strict offline lint checked all 40 skills and returned no warnings or errors. It emitted four informational findings across two pairs: backend/frontend architecture and general writing/Humanizer. Its overlap report also connected product-story, landing-page and GitHub README skills. These are useful alternatives; the report gives collision clues rather than a reason to consolidate them.
+
+A 46-case offline keyword smoke test, with one ordinary request per skill and six out-of-scope controls, selected the expected skill for all 40 in-scope requests. It abstained on three of the unrelated requests; the other three routed to `write-interface-content`. This fixture tests description matching with a lexical router, not an assistant's semantic judgement. The labeled requests are in [`skill-reach-queries.json`](../../evaluations/skill-selection/skill-reach-queries.json). Reproduce with the pinned checkout:
+
+```sh
+git clone https://github.com/google/skill-reach /tmp/skill-reach
+git -C /tmp/skill-reach checkout 6568a12173d4b91c79e3d3844cdfa469f851e5da
+cd /tmp/skill-reach
+uv sync --no-default-groups
+.venv/bin/reach lint --strict /path/to/skills/skills --agent keyword --format json
+.venv/bin/reach overlap /path/to/skills/skills --all --no-truncate --agent keyword --format json
+.venv/bin/reach eval --skills /path/to/skills/skills \
+  --queries /path/to/skills/evaluations/skill-selection/skill-reach-queries.json \
+  --agent keyword --mode all --out /tmp/skill-reach-eval.json --quiet --yes
+```
+
+This smoke test is deliberately narrow: its authored prompts test the current descriptions with a deterministic lexical router. Its positive result is a reproducible metadata-routing baseline, not an estimate of live assistant accuracy. The unrelated prompts also show that this lexical driver can overselect from a broad skills catalogue. Ordinary real project requests, competing skills and no-skill cases are still needed to measure each host and model.
+
+The NVIDIA SkillEvaluator `harness-check` used here is version 1.2.1. It loads skill lists from versioned profiles and needs no API key or agent run. With the shorter catalogue, Claude Code loaded all 40 descriptions. Codex loaded 39 without a catalogue issue and flagged one long skill body separately:
+
+| Skill and harness | Finding | User-visible effect and available path |
+| --- | --- | --- |
+| `humanizer` in Codex | `SKILL.md` is 40,832 bytes (about 10,208 tokens). A shell read may keep only the beginning and end after roughly 10,000 tokens. | The middle of the guidance can be missing on an implicit shell-based load. An explicit `$humanizer` mention injects the complete file in the tested profile. The upstream body remains intact. |
+| `gingiris-github-star-growth` and `storytelling-framework` in Claude Code | Currency values written as `$N` can be interpreted as positional argument placeholders. | Their local copies now write the same amounts with a `USD` prefix. The harness loads both without this finding; attribution records explain the small formatting adaptation. |
+
 ## Evidence boundary
 
 Published checks cover portable packaging, metadata selection and observed staged resource access. They do not establish native activation across the listed clients. The [selection evaluation](selection-evaluation.md) identifies the exact cases, prompts and observed results.

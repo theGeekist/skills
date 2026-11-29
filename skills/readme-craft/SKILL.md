@@ -1,6 +1,6 @@
 ---
 name: readme-craft
-description: Generate and improve README files using a 3-tier layout strategy, GitHub-native formatting patterns, badge guidance, and a state-driven workflow. Use when the user says "write a README", "generate a README", "create a README", "improve this README", "review my README", "make my README better", "add badges", or "fix my README layout".
+description: "Create GitHub READMEs with progressive structure, native formatting, badges and visuals."
 license: MIT
 metadata:
   author: motiful

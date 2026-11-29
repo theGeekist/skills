@@ -51,7 +51,7 @@ Read the [complete skill instructions](../../skills/gingiris-github-star-growth/
 
 ## Practices behind this skill
 
-Upstream skill from Gingiris-1031/gingiris-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from Gingiris-1031/gingiris-skills; currency amounts use a USD prefix to prevent Claude Code argument substitution. Numeric values and other instructions are preserved. Attribution and the original MIT licence notice accompany the package.
 
 - [Gingiris-1031/gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills/blob/d22f7ae693568981b4a254b9469256c4b9e0e1b9/skills/gingiris-github-star-growth/SKILL.md)
 

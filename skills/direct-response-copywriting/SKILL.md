@@ -1,6 +1,6 @@
 ---
 name: direct-response-copywriting
-description: Write persuasive copy that gets read and converts — ads, headlines, landing pages, email, video scripts (VSLs/short-form), product descriptions, sales pages, CTAs. Use when the user asks to write, rewrite, sharpen, or critique any marketing/sales/persuasive copy, craft a hook or headline, or make writing "convert" or "punchier." Built on classic direct-response frameworks (Ogilvy, Hopkins, Sugarman, Wall Street Journal) as taught by Sam Parr (founder of The Hustle, co-host of My First Million).
+description: "Write direct-response ads, landing pages, email and sales pages with a clear hook, proof and offer."
 ---
 
 # Copywriting

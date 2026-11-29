@@ -22,6 +22,17 @@ class SkillLoadingTests(unittest.TestCase):
         installed = {path.parent.name for path in (ROOT / "skills").glob("*/SKILL.md")}
         self.assertEqual(set(self.profiles()), installed)
 
+    def test_activation_descriptions_fit_common_catalogue_budgets(self):
+        catalogue = json.loads((ROOT / "standards/skill-catalogue.json").read_text())["skills"]
+        descriptions = {
+            name: skill["activation_description"]
+            for name, skill in catalogue.items()
+        }
+        self.assertLessEqual(max(map(len, descriptions.values())), 1024)
+        # Keep at least 400 characters under the 8,000-character Codex and
+        # Claude Code profile budget observed by SkillEvaluator harness-check.
+        self.assertLessEqual(sum(map(len, descriptions.values())), 7600)
+
     def test_frontmatter_fences_are_standalone_lines(self):
         for name in self.profiles():
             with self.subTest(skill=name):

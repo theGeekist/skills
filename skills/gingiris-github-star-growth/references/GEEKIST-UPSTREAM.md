@@ -1,8 +1,8 @@
 # Upstream source and attribution
 
-This skill is included verbatim from [Gingiris-1031/gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills/tree/d22f7ae693568981b4a254b9469256c4b9e0e1b9) at commit `d22f7ae693568981b4a254b9469256c4b9e0e1b9`.
+This skill comes from [Gingiris-1031/gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills/tree/d22f7ae693568981b4a254b9469256c4b9e0e1b9) at commit `d22f7ae693568981b4a254b9469256c4b9e0e1b9`.
 
-The upstream `SKILL.md` and its selected supporting files are reproduced without editorial changes. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
+The upstream `SKILL.md` and selected supporting files are preserved. Currency amounts in `SKILL.md` use a `USD` prefix instead of `$` so Claude Code does not treat amounts as positional argument placeholders. The amounts and other instructions are unchanged. Geekist adds this attribution record, local interface icons and the upstream licence in `LICENSE.upstream`.
 
 Source skill path: [`skills/gingiris-github-star-growth/SKILL.md`](https://github.com/Gingiris-1031/gingiris-skills/blob/d22f7ae693568981b4a254b9469256c4b9e0e1b9/skills/gingiris-github-star-growth/SKILL.md)
 

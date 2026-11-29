@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/landing-page-architect/SKILL
 
 ## Practices behind this skill
 
-Upstream skill from alex-kashkarov/skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from alex-kashkarov/skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [alex-kashkarov/skills](https://github.com/alex-kashkarov/skills/blob/c83409df59e0382201bd75940e850e537594b15d/Skills/landing-page-architect/SKILL.md)
 

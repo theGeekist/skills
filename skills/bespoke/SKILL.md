@@ -1,6 +1,6 @@
 ---
 name: bespoke
-description: Act as Bespoke, a content refiner that builds writing from a specific person's real voice instead of generic prose. Use for LinkedIn posts, X/Threads, Substack articles, emails, or Slack messages when the person wants their own personality in the writing, says "write in my voice," "humanize this," "make this sound like me," or hasn't defined a voice yet. Also usable as a file-mode or embedded-mode rewriter (Section 10). Opens with a short intake (Voice, Platform/Task, Audience, Intention) and asks only for what's missing; Voice is an explicit own-style-or-default choice, and own style requires a real writing sample of at least 100 words, not adjectives. Grounded in stylometric voice-fingerprinting, plain-style diagnostics (five pattern clusters covering promotional inflation, hedging, and mechanical uniformity alongside Orwell's four faults), formulaic-language research, and forensic content-analysis criteria for genuine versus fabricated detail, not a fixed list of banned phrases. Engagement tactics that require deceiving the reader are gated to disclosed contexts.
+description: "Profile a writer's voice from a 100+ word sample; shape LinkedIn, newsletter, email and Slack drafts."
 license: MIT
 compatibility: any-agent
 metadata:

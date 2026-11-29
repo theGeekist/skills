@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/developer-marketing-playbook
 
 ## Practices behind this skill
 
-Upstream skill from Gingiris-1031/gingiris-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from Gingiris-1031/gingiris-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [Gingiris-1031/gingiris-skills](https://github.com/Gingiris-1031/gingiris-skills/blob/d22f7ae693568981b4a254b9469256c4b9e0e1b9/skills/developer-marketing-playbook/SKILL.md)
 

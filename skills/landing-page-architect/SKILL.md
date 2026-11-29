@@ -1,6 +1,6 @@
 ---
 name: landing-page-architect
-description: Create, audit, or rewrite product and service landing pages using offer diagnosis, bottleneck-aware structure, concrete block-by-block copy, proof, risk reduction, decision details, and CTA guidance. Use when Codex is asked to write landing-page copy, choose a landing-page structure, diagnose conversion issues, improve hero/value proposition/CTA/proof/FAQ/pricing blocks, or create product, service, SaaS, AI, developer-tool, startup, lead-gen, demo-request, waitlist, consultation, local-service, or high-ticket offer pages.
+description: "Create landing pages with offer, audience, proof and calls to action for pricing, demos and waitlists."
 ---
 
 # Landing Page Architect

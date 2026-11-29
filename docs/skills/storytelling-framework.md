@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/storytelling-framework/SKILL
 
 ## Practices behind this skill
 
-Upstream skill from realjaymes/marketingagentskills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from realjaymes/marketingagentskills; currency amounts use a USD prefix to prevent Claude Code argument substitution. Numeric values and other instructions are preserved. Attribution and the original MIT licence notice accompany the package.
 
 - [realjaymes/marketingagentskills](https://github.com/realjaymes/marketingagentskills/blob/cf3c48f1092caa66ca7391308c2e760216302f77/skills/storytelling-framework/SKILL.md)
 

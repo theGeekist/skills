@@ -1,6 +1,6 @@
 ---
 name: better-usage
-description: Diagnose and repair semantically mismatched word combinations while preserving the intended claim. Use when prose is grammatical but a verb does not literally fit its subject or object, a claim or section is given an action it cannot perform, an abstract relation is hidden by vague personification, an abstract process hides the actor or implies a review that the source does not establish, or replacing one verb still leaves a sloppy relation that needs an intermediate noun.
+description: "Fix semantically mismatched words in grammatical prose, especially verbs, subjects, objects and claims."
 ---
 
 # Better Usage

@@ -1,6 +1,6 @@
 ---
 name: github-readme-and-profile-writing
-description: Writes and improves GitHub READMEs for projects, skills, organizations, and personal profiles—clear positioning, install and quick start, visual proof, badges, and one next action. Use when creating, auditing, or rewriting a README or profile README.
+description: "Improve GitHub READMEs and profiles with positioning, setup, quick starts and visual proof."
 ---
 
 # GitHub README and Profile Writing

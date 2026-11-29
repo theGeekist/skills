@@ -1,6 +1,6 @@
 # External skill source evaluation
 
-This review covers each repository and reference raised in the product-narrative discussion. The 27 selected skills are compiled as separate packages from pinned upstream commits, with selected supporting files included. When a source name already exists in the collection, the package metadata gets a distinct name while the upstream instructions stay intact. Geekist adds catalogue and interface metadata, the original licence notice, attribution records and local interface icons.
+This review covers the sources selected for the 27 imported skills. Each package comes from a pinned upstream commit and includes its selected supporting files. Geekist gives each package a distinct `name` and a concise activation description so the full catalogue fits client startup limits. Two examples use a `USD` prefix for currency amounts so Claude Code does not parse them as argument placeholders; the values stay the same. Upstream instructions remain intact apart from this formatting adjustment. Each package also includes the original licence, commit-pinned attribution and local interface icons.
 
 ## Evaluation scope
 
@@ -50,11 +50,10 @@ All 15 selected source repositories were checked for an MIT licence before their
 
 ## Compatibility and runtime notes
 
-The pinned Agent Skills validator reports five exact upstream notices. Each is recorded in [`upstream-compatibility.json`](../../standards/upstream-compatibility.json), including its effect and available resolution. CI accepts only those exact messages and checks that every recorded notice still occurs. A different message or a new failure blocks the check.
+The pinned Agent Skills validator reports four exact upstream frontmatter notices. Each is recorded in [`upstream-compatibility.json`](../../standards/upstream-compatibility.json), including its effect and available resolution. CI accepts only those exact messages and checks that every recorded notice still occurs. A different message or a new failure blocks the check. The earlier `bespoke` description-length notice is resolved by the concise local activation description; its instruction body is unchanged.
 
 | Skill | Validator result | Practical effect |
 |---|---|---|
-| `bespoke` | Its 1,082-character description exceeds the 1,024-character limit. | Strict validators can reject its metadata before installation or discovery. |
 | `developer-marketing-playbook` | Frontmatter includes `source` and `tags`, fields outside the validator schema. | Strict validators can reject the package before loading its instructions. |
 | `gingiris-github-star-growth` | Frontmatter includes `when_to_use`, a field outside the validator schema. | Strict validators can reject the package before loading its instructions. |
 | `portfolio-positioning` | Frontmatter includes `argument-hint` and `version`, fields outside the validator schema. | Strict validators can reject the package before loading its instructions. |
@@ -72,6 +71,10 @@ The isolated-package check now covers every bundled Markdown file. [`upstream-co
 Readme Craft's `scripts/setup.sh` installs its npm dependencies. The comparison screenshot helper additionally uses the Playwright Chromium browser. Package installation is required for the bundled scripts; the skill instructions and references carry the README guidance.
 
 Other imported packages include scripts or external workflow steps. Those files remain source-faithful; this review did not execute them. One open-source-growth example references an image path absent from the pinned upstream commit, which is recorded here as an upstream example limitation.
+
+## Discovery metadata remediation
+
+On 29 November 2026, NVIDIA SkillEvaluator's offline harness check reported that the 40 activation descriptions totalled 17,385 characters, above the roughly 8,000-character description budgets in its Codex and Claude Code profiles. Those profiles shorten or omit descriptions as the catalogue grows, which can reduce skill discovery. The descriptions now total 7,527 characters; each remains below the Agent Skills 1,024-character per-description limit. A repository test keeps the catalogue below 7,600 characters, leaving more than 400 characters under the observed client budgets. Geekist-authored activation descriptions retain their broad wording; imported skills use concise local metadata. Instruction bodies and references remain intact apart from the two documented currency-format adjustments. The profile check is a compatibility simulation, not a live Codex or Claude Code activation test.
 
 The team plans to assess output quality organically through real project work, using verified product facts and project context as the evaluation basis.
 

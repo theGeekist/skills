@@ -1,15 +1,6 @@
 ---
 name: gingiris-github-star-growth
-description: |
-  🇺🇸 GitHub Star Sustained Growth Playbook — Monthly 300+ star growth SOP. Content rhythm, community ops, event-driven growth, contributor & ambassador systems. Battle-tested: AFFiNE 0→60K+, Client Project A 0→10K stars.
-  
-  🇨🇳 GitHub Star 持续增长实操手册 — 月增 300+ Star 的完整 SOP。内容节奏、社区运营、活动驱动增长、Contributor 与 Ambassador 体系。实战验证：AFFiNE 0→60K+、Client Project A 0→10K Star。
-  
-  🇯🇵 GitHub Star 持続成長プレイブック — 月間300+ Star成長SOP。コンテンツリズム、コミュニティ運営、イベント駆動成長、Contributor＆Ambassadorシステム。実戦検証：AFFiNE 0→60K+、Client Project A 0→10K Star。
-  
-  🇰🇷 GitHub Star 지속 성장 플레이북 — 월 300+ 스타 성장 SOP. 콘텐츠 리듬, 커뮤니티 운영, 이벤트 기반 성장, Contributor & Ambassador 시스템. 실전 검증: AFFiNE 0→60K+, Client Project A 0→10K 스타.
-  
-  Triggers: "GitHub star growth" | "sustained star growth" | "monthly star growth" | "star growth SOP" | "contributor system" | "ambassador program" | "open source community" | "community growth" | "developer community growth" | "star持续增长" | "Star增长" | "开源社区运营" | "贡献者体系"
+description: "Plan sustained GitHub star growth through content, events, community, contributors and ambassadors."
 when_to_use: |
   Use this skill when you need to: sustain monthly GitHub star growth (300+/month), build
   contributor and ambassador systems, operate developer community content rhythm, or scale
@@ -124,7 +115,7 @@ AI 冒充真人互动。平台规则、KOL 报价、账号数据与转化率必�
 | 渠道 | 频率 | 策略 | 转化效率 |
 |:---|:---|:---|:---|
 | **Reddit** | 每周 2-3 帖 | r/selfhosted, r/programming, r/MachineLearning | 帖子→Star 直接转化（AFFiNE 累计 2000+ stars） |
-| **Hacker News** | 每月 1-2 次 | Content submission via agency ($500/post, ensure HN guidelines compliance — submissions must be genuine and relevant) | 爆发式，单帖可带 200-500 stars |
+| **Hacker News** | 每月 1-2 次 | Content submission via agency (USD 500/post, ensure HN guidelines compliance — submissions must be genuine and relevant) | 爆发式，单帖可带 200-500 stars |
 | **Discord/Telegram** | 每天 | 日常互动、问题解答 | 社区留存、口碑传播 |
 | **Dev.to / Hashnode** | 每周 1 篇 | 跨平台分发 | SEO + 开发者发现 |
 
@@ -172,7 +163,7 @@ AI 冒充真人互动。平台规则、KOL 报价、账号数据与转化率必�
 | 渠道 | 适用阶段 | 效率指标 | 优先级 |
 |:---|:---|:---|:---|
 | Reddit | 全周期 | 帖子→Star 直接转化 | ⭐⭐⭐ |
-| Hacker News | 爆发期 | $500/帖, 30 points | ⭐⭐⭐ |
+| Hacker News | 爆发期 | USD 500/帖, 30 points | ⭐⭐⭐ |
 | Twitter/X | 全周期 | DM回复率 3-5% | ⭐⭐⭐ |
 | LinkedIn | B2B获客 | DM回复率 10-15% | ⭐⭐ |
 | YouTube | 内容沉淀 | 30 SGD 推流有效 | ⭐⭐ |
@@ -180,15 +171,15 @@ AI 冒充真人互动。平台规则、KOL 报价、账号数据与转化率必�
 
 ---
 
-## 预算分配（月度 $2K-5K 档）
+## 预算分配（月度 USD 2K-5K 档）
 
 | 项目 | 预算 | 预期产出 |
 |:---|:---|:---|
-| HN Agency | $500-1000 | 1-2 帖, 各 30+ points |
-| YouTube 推流 | $100-300 | 视频曝光 + 网站点击 |
-| KOL 合作 | $500-2000 | 5-10 个中腰部 KOL |
-| 活动费用 | $200-500 | 1次线上 + 物料 |
-| 工具订阅 | $100-200 | Phantombuster、分析工具 |
+| HN Agency | USD 500-1000 | 1-2 帖, 各 30+ points |
+| YouTube 推流 | USD 100-300 | 视频曝光 + 网站点击 |
+| KOL 合作 | USD 500-2000 | 5-10 个中腰部 KOL |
+| 活动费用 | USD 200-500 | 1次线上 + 物料 |
+| 工具订阅 | USD 100-200 | Phantombuster、分析工具 |
 
 > **Note:** Automated outreach must comply with platform rate limits and anti-spam policies. Always respect opt-out requests.
 

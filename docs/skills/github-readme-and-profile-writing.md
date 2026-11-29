@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/github-readme-and-profile-wr
 
 ## Practices behind this skill
 
-Upstream skill from hridoy43/agent-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from hridoy43/agent-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [hridoy43/agent-skills](https://github.com/hridoy43/agent-skills/blob/966b696aaa1873421f9f0b901e03f647906c48d0/skills/github-readme-and-profile-writing/SKILL.md)
 

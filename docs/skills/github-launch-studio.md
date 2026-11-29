@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/github-launch-studio/SKILL.m
 
 ## Practices behind this skill
 
-Upstream skill from MJorgin/github-launch-studio; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from MJorgin/github-launch-studio; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [MJorgin/github-launch-studio](https://github.com/MJorgin/github-launch-studio/blob/a7d590818e2819bc83b8707f78cd0516b5b11654/SKILL.md)
 

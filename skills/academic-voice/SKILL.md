@@ -1,6 +1,6 @@
 ---
 name: academic-voice
-description: Write or revise prose in the voice of a thoughtful, careful, precise academic who cares deeply about reader understanding and writes with personality and purpose. Use for research exposition, scholarly articles, textbook-style explanations, academic summaries, or drafts that should avoid corporate, LinkedIn, Reddit, and GitHub register.
+description: "Write precise academic prose for research, journal articles, textbooks and scholarly summaries."
 ---
 
 # Academic Voice
