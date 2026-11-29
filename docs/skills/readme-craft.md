@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/readme-craft/SKILL.md) and [
 
 ## Practices behind this skill
 
-Upstream skill from motiful/readme-craft; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
+Adapted from motiful/readme-craft, with guidance on README structure, visuals and progressive detail. Attribution and the upstream MIT licence accompany the package.
 
 - [motiful/readme-craft](https://github.com/motiful/readme-craft/blob/7bcde93a01b4834eb5974fa457a0c241064c4429/SKILL.md)
 

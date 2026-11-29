@@ -49,7 +49,7 @@ Read the [complete skill instructions](../../skills/work-humanizer/SKILL.md) and
 
 ## Practices behind this skill
 
-Upstream skill from phuryn/work-humanizer; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
+Adapted from phuryn/work-humanizer, with rewrite and interview modes grounded in the author's facts, reasoning and voice. Attribution and the upstream MIT licence accompany the package.
 
 - [phuryn/work-humanizer](https://github.com/phuryn/work-humanizer/blob/0a9065791d021f3dda695f3887cb2ae4c0eacbcf/skills/work-humanizer/SKILL.md)
 

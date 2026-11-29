@@ -94,13 +94,13 @@ The walkthrough follows one feature from its original facts through an implement
 
 ## Installation options
 
-The `skills` CLI installs the full collection or an individual skill into a supported agent environment. After v1.10.0 is published, install that release with:
+The `skills` CLI installs the full collection or an individual skill into a supported agent environment. To install a specific release, set `RELEASE_TAG` to its Git tag:
 
 ```sh
-npx skills@latest add https://github.com/theGeekist/skills/tree/v1.10.0
+npx skills@latest add "https://github.com/theGeekist/skills/tree/$RELEASE_TAG"
 ```
 
-The v1.10.0 release will include a dedicated ChatGPT plugin archive. [Client support and installation routes](docs/language-system/integration.md) describe the separate plugin distribution and local checkout options.
+Releases provide a dedicated ChatGPT plugin archive. [Client support and installation routes](docs/language-system/integration.md) describe the separate plugin distribution and local checkout options.
 
 ## Research and design
 
@@ -119,7 +119,7 @@ Read the [research foundations](docs/language-system/research-baseline.md), [fra
 
 The 27 imported skills keep their upstream instructions, commit-pinned attribution and original MIT licence notices. Humanizer's 39-pattern catalogue is bundled separately so Codex can load the entry point without losing any guidance. The [external skills review](docs/language-system/external-skills-review.md) records package compatibility, runtime requirements and the source evaluation.
 
-The backend playbook expresses [@pipewrk's architecture rules](docs/language-system/architecture-rule-preservation.md); the frontend playbook preserves Geekist's feature-first rules and includes additional owner-requested guidance. Geekist's writing guidance explains both.
+The backend playbook expresses [@pipewrk's architecture rules](docs/language-system/architecture-rule-preservation.md); the frontend playbook expresses Geekist's feature-first rules for ownership, composition and presentation. Geekist's writing guidance explains both.
 
 ## Contribute and inspect
 

@@ -19,7 +19,7 @@ metadata:
 
 ---
 
-## 2026 执行覆盖条款
+## 执行原则
 
 先检查 `Go / Fix / No-Go`：Quick Start 是否由陌生开发者验证、Demo 是否可复现、
 License/安全/隐私是否清楚、Issues/PR/社区是否有 owner、是否跟踪 activation/D7/

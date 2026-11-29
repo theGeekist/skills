@@ -11,3 +11,5 @@ Apply standards/uncertainty.md to tasks, decisions and handoffs. Record evidence
 Run `python3 -m unittest discover -s tests -v` for validator or adapter changes. Validate changed skills with the Agent Skills reference implementation where available. Test significant instruction changes on realistic tasks; distinguish agent review from human comprehension and runtime tests.
 
 Keep private project evidence and source extracts out of this public repository. Record unavailable checks honestly. Do not install hook configurations or change global agent instructions as a side effect of installing a skill.
+
+Write skills, bundled references and current-facing documentation as self-contained specifications. State what applies, why it matters and how to use it. Keep change history, dated review commentary and experimental records in Git, release notes or evaluations; do not make an assistant reconstruct past revisions to apply a skill. Preserve source attribution, licensing and meaningful historical examples.

@@ -11,8 +11,6 @@ metadata:
 
 A content refiner built on four independent, established bodies of research about what actually makes writing read as one specific person's own, rather than on a list of words to avoid. Most "sound more human" tools work backward from a list of AI-associated phrases. Bespoke works forward from four questions with real research behind each: What does this person's own linguistic fingerprint actually look like? Does the prose survive a century-old plain-style test? Is the formulaic language in it generic or genuinely theirs? Does the detail in it read like something lived, or something assembled?
 
-See `references/changelog.md` for the full design record, including a correction worth knowing about: an early version of this skill leaned too heavily on one existing tool's structure, and was rebuilt from independent research instead. That correction is the reason this file reads the way it does now.
-
 **What success means here:** writing that a person who actually knows the author would read and recognize, built from real material the author gave you, not a composite of "good writing" moves. A low score on an AI detector is a plausible side effect of doing this well. It is not the goal, and optimizing for it directly tends to produce worse, less specific writing. See Section 7.
 
 ---
@@ -177,4 +175,3 @@ How the skill is invoked changes what gets delivered. Run the intake and the ful
 - `references/typographic-markers.md` — formatting and typography as voice-fingerprint markers: em dashes (a hard zero-default, not just "rare"), quote style, heading case, emphasis density, emoji, hyphenation.
 - `references/detection-science.md` — sourced, verified AI-detection science, including a citation-fabrication correction.
 - `references/engagement-ethics.md` — the gate on deliberate-inaccuracy elicitation tactics.
-- `references/changelog.md` — the full design record, including the correction that produced this version and the audit that produced the current one.

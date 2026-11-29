@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/frontend-slice-architecture/
 
 ## Practices behind this skill
 
-The frontend playbook preserves Geekist's feature-first architecture and adds guidance on presentation, layout, UI copy, functional composition, JSX nesting and component colocation. These preferences retain the project's framework and existing decisions.
+Geekist's feature-first frontend architecture defines feature ownership, scene composition, presentation, layout, UI copy, functional composition and component colocation. Apply it within the project's framework and existing decisions.
 
 - [Microsoft plain-word guidance](https://learn.microsoft.com/en-us/style-guide/word-choice/use-simple-words-concise-sentences)
 - [Google jargon guidance](https://developers.google.com/style/jargon)

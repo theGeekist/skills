@@ -2,7 +2,7 @@
 
 This skill is adapted from [phuryn/work-humanizer](https://github.com/phuryn/work-humanizer/tree/0a9065791d021f3dda695f3887cb2ae4c0eacbcf) at commit `0a9065791d021f3dda695f3887cb2ae4c0eacbcf`.
 
-Geekist adapts the `SKILL.md` frontmatter for local skill identity and discovery. The upstream instruction body and selected supporting files are preserved. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
+Geekist adapts the `SKILL.md` frontmatter for local skill identity and discovery. The skill expresses the upstream method as practical authorship and editing principles without dated test narration. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
 
 Source skill path: [`skills/work-humanizer/SKILL.md`](https://github.com/phuryn/work-humanizer/blob/0a9065791d021f3dda695f3887cb2ae4c0eacbcf/skills/work-humanizer/SKILL.md)
 

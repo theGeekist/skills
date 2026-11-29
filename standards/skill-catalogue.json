@@ -188,7 +188,7 @@
         "after": "Keep checkout workflow state in its feature. Let the scene compose the feature with shared UI primitives.",
         "source_facts": "Checkout owns its workflow state. The shared button is a UI primitive, and scenes compose features."
       },
-      "source_basis": "The frontend playbook preserves Geekist's feature-first architecture and adds guidance on presentation, layout, UI copy, functional composition, JSX nesting and component colocation. These preferences retain the project's framework and existing decisions.",
+      "source_basis": "Geekist's feature-first frontend architecture defines feature ownership, scene composition, presentation, layout, UI copy, functional composition and component colocation. Apply it within the project's framework and existing decisions.",
       "reference": "placement-and-contracts.md",
       "sources": [
         {
@@ -518,7 +518,7 @@
         "after": "Use the skill's complete instructions to shape a specific, source-faithful result for its intended reader.",
         "source_facts": "Illustrative example; this entry records source and package review."
       },
-      "source_basis": "Upstream skill from motiful/readme-craft; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.",
+      "source_basis": "Adapted from motiful/readme-craft, with guidance on README structure, visuals and progressive detail. Attribution and the upstream MIT licence accompany the package.",
       "reference": "GEEKIST-UPSTREAM.md",
       "sources": [
         {
@@ -967,7 +967,7 @@
         "after": "Use the skill's complete instructions to shape a specific, source-faithful result for its intended reader.",
         "source_facts": "Illustrative example; this entry records source and package review."
       },
-      "source_basis": "Upstream skill from msimchowitz/writing-skills; all 39 pattern definitions, examples and detection guidance are preserved verbatim in a bundled reference, while the entry point retains its workflow and links to that catalogue. Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.",
+      "source_basis": "Adapted from msimchowitz/writing-skills. The entry point links to a complete 39-pattern catalogue with definitions, examples and detection guidance. Attribution and the upstream MIT licence accompany the package.",
       "reference": "GEEKIST-UPSTREAM.md",
       "sources": [
         {
@@ -1057,7 +1057,7 @@
         "after": "Use the skill's complete instructions to shape a specific, source-faithful result for its intended reader.",
         "source_facts": "Illustrative example; this entry records source and package review."
       },
-      "source_basis": "Upstream skill from blisse-code/bespoke; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.",
+      "source_basis": "Adapted from blisse-code/bespoke, with practical voice profiling and editing guidance. Attribution and the upstream MIT licence accompany the package.",
       "reference": "GEEKIST-UPSTREAM.md",
       "sources": [
         {
@@ -1087,7 +1087,7 @@
         "after": "Use the skill's complete instructions to shape a specific, source-faithful result for its intended reader.",
         "source_facts": "Illustrative example; this entry records source and package review."
       },
-      "source_basis": "Upstream skill from phuryn/work-humanizer; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.",
+      "source_basis": "Adapted from phuryn/work-humanizer, with rewrite and interview modes grounded in the author's facts, reasoning and voice. Attribution and the upstream MIT licence accompany the package.",
       "reference": "GEEKIST-UPSTREAM.md",
       "sources": [
         {
@@ -1207,7 +1207,7 @@
         "after": "Use the skill's complete instructions to shape a specific, source-faithful result for its intended reader.",
         "source_facts": "Illustrative example; this entry records source and package review."
       },
-      "source_basis": "Upstream skill from Gingiris-1031/gingiris-skills; currency amounts use a USD prefix to prevent Claude Code argument substitution. Numeric values and other instructions are preserved. Attribution and the original MIT licence notice accompany the package.",
+      "source_basis": "Adapted from Gingiris-1031/gingiris-skills, with sustained adoption and community guidance. Explicit USD notation prevents argument substitution. Attribution and the upstream MIT licence accompany the package.",
       "reference": "GEEKIST-UPSTREAM.md",
       "sources": [
         {

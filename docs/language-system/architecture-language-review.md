@@ -1,44 +1,18 @@
-# Language improvements with architecture meaning preserved
+# Architecture guidance and editorial principles
 
-Reviewed 29 October 2026. The active backend and frontend skills use shorter cores, descriptive sections, explained terms and concern-specific references. The acceptance condition is preserved rule meaning, including force and exceptions, rather than identical wording.
+The backend and frontend skills express architecture rules through descriptive sections, clear terms and concern-specific references. Preserve the meaning of each rule, including its force, rationale and exceptions. Use the active playbooks as the authority for application.
 
-## Independent comparison
+## Backend and frontend
 
-The review compared each architecture core and all three references against the governing sources retained in `standards/architecture-rules/`, from the pre-language-system revision `fcbd5a9`.
+- [Backend architecture](../../skills/backend-slice-architecture/SKILL.md): capability ownership, placement, public contracts, dependencies, orchestration, sharing and migration.
+- [Frontend architecture](../../skills/frontend-slice-architecture/SKILL.md): feature ownership, scene composition, public contracts, shared UI and platform conventions.
 
-| Skill | Review coverage and correction |
-| --- | --- |
-| Backend | Checked all original sections: ownership, placement/promotion conditions, dependency permissions, naming exceptions, delivery, locale/configuration, workspace options, migration, public contracts and amber/red responses. Restored the original force of shallow nesting as a preference and the restriction on internal helper utilities. Removed earlier summary drift involving review urgency, shared boundaries, locale ownership and duplication harm. |
-| Frontend | Checked all original sections: local placement and day-one exceptions, feature/scene boundaries, sibling public dependencies, public surfaces, sharing/state conditions, platform helpers, naming, locale/configuration, migration and review responses. Removed the added independent-testability requirement and approval qualifier. |
+Frontend guidance covers distinct presentational and stateful responsibilities, layout containers, dictionary-based UI copy, functional composition and colocation of related stateful components. JSX nesting is a design signal rather than an inflexible limit.
 
-The reviewers found no further material changes in architectural meaning. This is independent agent review, not a mechanical proof or a human comprehension study. The source-integrity test protects the original comparison inputs; active wording may improve. The additions below were explicitly requested for the active frontend guidance and are kept separate from the historical comparison.
+## Editorial principles
 
-## Additional frontend guidance
+Use descriptive headings, explain specialised terms and load references according to the work. Treat implementation examples as illustrative, not as requirements to change frameworks or naming conventions.
 
-On 29 November 2026, the repository owner requested these additions to the active frontend playbook:
+The [framework map](../../standards/framework-evidence.md) connects guidance to source material. The [walkthrough](skill-walkthrough.md) illustrates the skills in ordinary project work.
 
-- Separate presentational responsibilities from stateful or logical responsibilities.
-- Let layout containers handle spatial composition while feature owners retain business logic.
-- Keep UI copy in dictionaries and reference it from the view (JSX or the framework's equivalent UI syntax). Server-supplied text is the exception.
-- Favour functional programming and composable functions.
-- Treat three or more JSX nesting levels as a signal to reconsider composition.
-- Colocate related stateful components. Multiple component functions can share a file when they belong together. One component per file is not inherently desirable.
-
-These additions are recorded in the active skill and its placement and review references. They are local guidance, separate from the preserved historical comparison source.
-
-## Language and source review across all eleven skills
-
-The collection-wide review also inspected the other nine main skills. Descriptive headings expose purpose, project authority and selective detail. Each main file now offers a source route through its bundled reference, with primary links and explicit local adaptations. The router has its own small source reference; no skill requires the complete research map as default context.
-
-The [framework map](../../standards/framework-evidence.md) traces every skill to the source-derived instruction or local requirement. The [walkthrough](skill-walkthrough.md) shows purposes, ordinary requests, expected artefacts and an invented connected example. The [README](../../README.md) exposes both routes along with the original research and source evaluation.
-
-## Executed checks
-
-- Shared baseline and canonical reference synchronisation: no drift after regeneration.
-- Repository terminology registry and contextual lint: no findings across all skill Markdown.
-- Configured Vale advisory rule: no findings across all skills, current canonical guidance and README.
-- Portable Agent Skills validator: all eleven packages valid.
-- Python suite with optional Vale enabled: 59 tests pass.
-- Independent installation link checks: bundled reference targets resolve without repository siblings.
-
-These checks establish structure, selected vocabulary consistency and the configured style signals. They do not establish framework certification, native client activation or universal readability. Current whitespace word counts are in [context-budget.json](context-budget.json); the previous split trial remains separately labelled historical evidence.
+Validate preservation of architectural meaning with the repository's source comparisons and tests.

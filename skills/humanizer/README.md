@@ -218,33 +218,6 @@ also checks whether important paragraphs end where their reasoning arrives.
 - [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) - Primary source
 - [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup) - Maintaining organization
 
-## Version History
-
-- **2.15.0** - Added pattern #39 for paragraphs and abstracts that fade out on setup or append a vague sentence merely to sound complete. Humanizer now invokes better-usage, academic-voice, and writing-cadence by default, with genre calibration before the academic pass and paragraph closure included in the final cadence audit. This modified copy remains under the upstream MIT License.
-- **2.14.0** - Added pattern #38 for word combinations that assign claims, evidence, sections, or prose actions they cannot perform, including cases where an intermediate such as extent or consequence is missing. Abstracts are now reviewed as complete arguments, and Humanizer invokes the shared better-usage and writing-cadence passes. This modified copy remains under the upstream MIT License.
-- **2.13.0** - Expanded every Humanizer pass to cover titles, section and subsection headings, captions, callout titles, and other reader-visible labels. Pattern #29 now catches generic or overbuilt headings, while pattern #36 replaces its forced passive example with a natural full-sentence recast. This modified copy remains under the upstream MIT License.
-- **2.12.1** - Expanded pattern #35 to catch short catalogs of loosely related objects, not only long bullet lists. A list now needs a governing relation. The final audit rejects ordinary paragraphs with more than one list-shaped sentence and adjacent list-shaped sentences anywhere in the draft, unless the series are complete reference sets. This modified copy remains under the upstream MIT License.
-- **2.12.0** - Added pattern #37 for corporate shorthand that assigns prose jobs, ownership, or deliverables without naming its effect on the intended reader. The editing loop now checks the reader outcome directly. This modified copy remains under the upstream MIT License.
-- **2.11.0** - Added pattern #36 for object relative clauses that shift focus from the head noun to a new subject, including "setup that a result needs." The rule checks the full clause rather than locally fluent bigrams and permits passive voice when it keeps the head noun in focus. This modified copy remains under the upstream MIT License.
-- **2.10.0** - Added pattern #34 for question-word and fused-relative clause wrappers in headings and sentences, including indirect forms such as "state what the study learned." Added pattern #35 to stop rewrites from creating long, decorative lists. This modified copy remains under the upstream MIT License.
-- **2.9.1** - Improved distribution and portability: removed nonportable frontmatter and tool preapprovals, made global installation the documented default, added package validation, and removed the duplicated long-form example from the runtime prompt. No change to the 33 patterns.
-- **2.9.0** - Added a no-fabrication rule: rewrites may not invent facts, names, dates, or citations not present in the source, and every example that modeled invented specifics was re-cut to use only source information (fixes #187). Replaced paragraph-count parity with an information-over-shape rule, made a user's voice sample outrank the em dash ban, and added invocation modes (pasted text / file / embedded). No change to the 33 patterns.
-- **2.8.3** - Moved the skill version from the unsupported top-level frontmatter key to `metadata.version` for Agent Skills and Claude compatibility. No change to the 33 patterns.
-- **2.8.2** - Replaced the full before/after example with a first-person Lisbon trip recap. The after now keeps the same topic, perspective, and rough length as the before while removing the AI tells without becoming clipped or slogan-like. No change to the 33 patterns.
-- **2.8.1** - Added cross-agent installation docs, optional Claude Code plugin packaging, and a compact secondhand-text false-positive guard. No change to the 33 patterns.
-- **2.8.0** - Added style/cadence patterns #31-33 for manufactured punchlines, aphorism formulas, and conversational rhetorical openers; expanded #20 to catch offer-to-continue chatbot closers. 33 patterns total.
-- **2.7.0** - Added pattern #30 (diff-anchored writing); made em/en dashes a hard cut rather than "overuse"; expanded #21 to cover speculative gap-filling ("maintains a low profile"). 30 patterns total.
-- **2.6.0** - Cleanup pass: consolidated the duplicated workflow sections, gated the personality guidance to content where voice is wanted, removed the model-fingerprinting subsection, and condensed the worked example. No change to the 29 patterns.
-- **2.5.1** - Added a passive-voice / subjectless-fragment rule, raising the total to 29 patterns
-- **2.5.0** - Added patterns for persuasive framing, signposting, and fragmented headers; expanded negative parallelisms to cover tailing negations; tightened wording around em dash overuse; fixed frontmatter wording to use "filler phrases"
-- **2.4.0** - Added voice calibration: match the user's personal writing style from samples
-- **2.3.0** - Added pattern #25: hyphenated word pair overuse
-- **2.2.0** - Added a final "obviously AI generated" audit + second-pass rewrite prompts
-- **2.1.1** - Fixed pattern #18 example (curly quotes vs straight quotes)
-- **2.1.0** - Added before/after examples for all 24 patterns
-- **2.0.0** - Complete rewrite based on raw Wikipedia article content
-- **1.0.0** - Initial release
-
 ## License
 
 MIT. This repository modifies Siqi Chen's Humanizer and preserves the original
