@@ -1,8 +1,8 @@
 # Upstream source and attribution
 
-This skill is included verbatim from [alex-kashkarov/skills](https://github.com/alex-kashkarov/skills/tree/c83409df59e0382201bd75940e850e537594b15d) at commit `c83409df59e0382201bd75940e850e537594b15d`.
+This skill is adapted from [alex-kashkarov/skills](https://github.com/alex-kashkarov/skills/tree/c83409df59e0382201bd75940e850e537594b15d) at commit `c83409df59e0382201bd75940e850e537594b15d`.
 
-The upstream `SKILL.md` and its selected supporting files are reproduced without editorial changes. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
+Geekist adapts the `SKILL.md` frontmatter for local skill identity and discovery. The upstream instruction body and selected supporting files are preserved. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
 
 Source skill path: [`Skills/landing-page-architect/SKILL.md`](https://github.com/alex-kashkarov/skills/blob/c83409df59e0382201bd75940e850e537594b15d/Skills/landing-page-architect/SKILL.md)
 

@@ -155,7 +155,7 @@ What changed and why: "nestled in the vibrant heart of," "blossomed into," and "
 - **Platform-specific structure**: Context-Core-Connect for LinkedIn and Substack, hook-plus-white-space for X and Threads, tight distillation for email and Slack.
 - **Three invocation modes**: pasted text (draft plus notes on what changed), file mode (rewrites a file in place, prose only), and embedded mode (bare final text for another agent or task using this skill as one step of a larger job).
 - **An honest engagement gate.** Rapport techniques that work by being honest are always available. Techniques that work by deceiving the reader are gated to disclosed, consensual contexts, not applied by default to published, audience-facing content. See `references/engagement-ethics.md`.
-- **Verified detection science, not fabricated statistics.** `references/detection-science.md` documents a citation-fabrication finding caught and excluded during research, and why current classifier-based detectors make surface-level evasion a weaker strategy than genuine specificity.
+- **Detection science.** `references/detection-science.md` explains the limitations of classifier-based detection and why genuine specificity matters more than surface-level evasion.
 
 ## Coverage against Wikipedia's "Signs of AI writing" guide
 
@@ -199,7 +199,7 @@ A few of the guide's Style-section items are Wikipedia-article conventions with 
 - **A stylometric voice fingerprint built from a real sample**, kept and updated across a whole conversation rather than applied once per rewrite (`SKILL.md` Section 1), grounded in the same authorship-attribution research used in forensic linguistics.
 - **A specificity test from forensic content-analysis criteria** (CBCA, Reality Monitoring) for distinguishing genuine detail from plausible-sounding invention, not just an AI-tell scan (`SKILL.md` Section 4).
 - **An honest-engagement gate** on rapport techniques that work by deceiving the reader, restricted to disclosed, consensual contexts rather than applied by default (`references/engagement-ethics.md`).
-- **Verified, sourced detection science**, including a documented citation-fabrication finding caught and excluded during this project's own research (`references/detection-science.md`).
+- **Detection science**, including the limits of classifier-based detection (`references/detection-science.md`).
 
 ## Repository structure
 
@@ -219,8 +219,7 @@ bespoke/
     ├── plain-style-diagnostics.md
     ├── typographic-markers.md
     ├── detection-science.md
-    ├── engagement-ethics.md
-    └── changelog.md
+    └── engagement-ethics.md
 ```
 
 ## Validating a local copy
@@ -230,16 +229,6 @@ python3 scripts/validate_package.py
 ```
 
 Stdlib only, no `pip install` required. Checks that `SKILL.md`'s name and version match `.claude-plugin/plugin.json`, that every file `SKILL.md` points to under `references/` actually exists, and that the marketplace entry resolves.
-
-## Version history
-
-- **2.4.0** — Corrected the pattern taxonomy's primary-source attribution: `references/plain-style-diagnostics.md`'s Clusters A through C now cite Wikipedia's "Signs of AI writing" guide directly, verified against the live page, rather than being attributed by way of `blader/humanizer`, which is itself downstream of that same guide. New README "References" section citing the Wikipedia guide and WikiProject AI Cleanup, its maintaining organization, without claiming any project affiliation beyond citation. The "Coverage" section is rebuilt against the guide's own Content, Language and Grammar, Style, and Communication sections (with its Wikipedia-specific markup and citation items explicitly noted as out of scope) rather than humanizer's numbered list. `blader/humanizer` now appears only in Credits, as the tool early development was benchmarked against. See `references/changelog.md`.
-- **2.3.0** — Made the Voice intake an explicit own-style-or-default choice rather than a default sample-or-adjectives request. Choosing own style now requires a real writing sample of at least 100 words, with an explicit ask for more if under that floor; adjectives alone no longer satisfy either path. Choosing default explicitly waives a personal fingerprint while keeping every plain-style and typographic default in force. New "The own-style-or-default gate" subsection in `SKILL.md` Section 1; intake item 1 and the Usage/"What it does" sections of this README updated to match. No change to any pattern in `plain-style-diagnostics.md` or `typographic-markers.md`. See `references/changelog.md`.
-- **2.2.1** — Added "Before / after example 2" to this README: a short, fictional, non-identifying personal narrative run through the installed skill with Voice pre-filled by a separate fixed personal-voice skill per Section 8, demonstrating Sections 1 and 4 (voice fingerprint, specificity test) on unformatted prose rather than the mostly structural/typographic first example. README-only; no change to `SKILL.md` or any pattern file. See `references/changelog.md`.
-- **2.2.0** — Full audit against `blader/humanizer` v2.9.1's complete 33-pattern taxonomy (see [Coverage](#coverage-against-wikipedias-signs-of-ai-writing-guide) above). Closed every remaining gap: significance/legacy inflation and promotional/brochure language (Fault 1), the full high-frequency AI-vocabulary list tied to Section 1's stylometry framing (Fault 3), passive voice and subjectless fragments as a named pattern (Fault 2), filler phrases as an explicit stock list (Fault 2), and two new clusters, D (hedging, throat-clearing, and empty closes) and E (mechanical uniformity), the latter with no equivalent in humanizer's taxonomy. Hardened the em-dash default from "rare" to a zero-default with a pre-delivery scan, matching humanizer's hard-constraint treatment while keeping the sample-override principle. Added `SKILL.md` Section 9 ("Presence, not just absence") on actively writing toward the voice fingerprint rather than only scrubbing tells, Section 10 (invocation modes: pasted text, file, embedded), and an explicit two-question self-audit step in the Application workflow. Expanded `plain-style-diagnostics.md`'s false-positive guidance from 4 items to 15. Added a before/after example and the coverage table above to this README. See `references/changelog.md` for the full audit account.
-- **2.1.0** — Closed a coverage gap found during a direct comparison against the tool this skill was originally benchmarked against: added typography and formatting as voice-fingerprint markers (`references/typographic-markers.md`) and three clusters of structural patterns (borrowed authority, decorative structure, borrowed register) to `references/plain-style-diagnostics.md`. Also fixed a stale internal section cross-reference. See `references/changelog.md` for the specific patterns added and why each was placed where it was.
-- **2.0.0** — Rebuilt around independent research (stylometry, Orwell's plain-style diagnostics, formulaic-language psycholinguistics, forensic content-analysis criteria) rather than a comparative audit of an existing tool. See `references/changelog.md` for the full account of what changed and why.
-- **1.0.0** — Initial release, built after benchmarking against an existing AI-tell removal tool. Superseded by 2.0.0's independent research base.
 
 ## License
 
@@ -252,4 +241,4 @@ MIT. See `LICENSE`.
 
 ## Credits
 
-Early development benchmarked against [blader/humanizer](https://github.com/blader/humanizer) (MIT), an existing open-source AI-tell removal skill that itself cites the Wikipedia guide above as its own primary source. Bespoke's current structure is built from independent research (see `references/changelog.md`); this credit reflects where the project started, not its present design or its present sourcing.
+Bespoke draws on independent writing research and acknowledges [blader/humanizer](https://github.com/blader/humanizer) (MIT) as a comparative reference.

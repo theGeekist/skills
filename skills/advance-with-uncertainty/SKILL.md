@@ -1,6 +1,6 @@
 ---
 name: advance-with-uncertainty
-description: "Use when a task, review, plan, report, handoff or status update contains unknowns, untested assumptions, missing evidence, pending checks or unclear blockers. Turn phrases such as not proven, no evidence, unverified or still pending into the next useful check, the affected decision and work that can continue."
+description: "When evidence is incomplete, assumptions are untested or work is blocked, identify useful next checks, decisions affected and work that can continue."
 ---
 
 # Advance with uncertainty

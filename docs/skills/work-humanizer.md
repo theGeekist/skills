@@ -7,8 +7,7 @@ Make work prose sound human while preserving every fact and commitment.
 
 ## When to use it
 
-Edit AI-sounding text so it reads like a careful person wrote it, without changing
-what it says or commits to. Built for work writing where the wording matters: sales
+Edit AI-sounding text into careful work prose while preserving its meaning and commitments. Built for work writing where the wording matters: sales
 and marketing copy, support replies, HR and legal letters, emails, docs, release
 notes, posts, landing pages. Two modes. Rewrite: edit the text you are given.
 Interview: when a draft is AI-composed and thin, ask the writer 3-5 sharp questions
@@ -50,7 +49,7 @@ Read the [complete skill instructions](../../skills/work-humanizer/SKILL.md) and
 
 ## Practices behind this skill
 
-Upstream skill from phuryn/work-humanizer; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Adapted from phuryn/work-humanizer, with rewrite and interview modes grounded in the author's facts, reasoning and voice. Attribution and the upstream MIT licence accompany the package.
 
 - [phuryn/work-humanizer](https://github.com/phuryn/work-humanizer/blob/0a9065791d021f3dda695f3887cb2ae4c0eacbcf/skills/work-humanizer/SKILL.md)
 

@@ -1,13 +1,6 @@
 {
   "version": 1,
   "validator_notices": {
-    "bespoke": {
-      "messages": [
-        "Description exceeds 1024 character limit (1082 chars)"
-      ],
-      "consequence": "Strict Agent Skills validators reject the package metadata, which can prevent installation or discovery in clients that enforce the limit.",
-      "resolution": "The upstream description remains intact. A shorter adapter description or an upstream metadata update can remove the notice while preserving the skill body."
-    },
     "developer-marketing-playbook": {
       "messages": [
         "Unexpected fields in frontmatter: source, tags. Only ['allowed-tools', 'compatibility', 'description', 'license', 'metadata', 'name'] are allowed."

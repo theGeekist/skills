@@ -7,7 +7,7 @@ Shape product stories and proof for websites, pricing and onboarding flows.
 
 ## When to use it
 
-Shapes truthful product narratives, message maps, proof, and CTAs for websites, landing pages, pricing, checkout, onboarding, and app flows, and adapts approved stories to video, thumbnail, and social briefs. Use when a surface must move a qualified audience to a credible next action without losing SEO, accessibility, or truth.
+Build truthful product narratives, message maps, proof, and CTAs for websites, landing pages, pricing, checkout, onboarding, and app flows, and adapt approved stories to video, thumbnail, and social briefs. Use when a surface should guide a qualified audience to a credible next action while preserving SEO, accessibility, and truth.
 
 Example request:
 
@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/conversion-storytelling/SKIL
 
 ## Practices behind this skill
 
-Upstream skill from hridoy43/agent-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from hridoy43/agent-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [hridoy43/agent-skills](https://github.com/hridoy43/agent-skills/blob/966b696aaa1873421f9f0b901e03f647906c48d0/skills/conversion-storytelling/SKILL.md)
 

@@ -94,13 +94,13 @@ The walkthrough follows one feature from its original facts through an implement
 
 ## Installation options
 
-The `skills` CLI installs the full collection or an individual skill into a supported agent environment. After v1.10.0 is published, install that release with:
+The `skills` CLI installs the full collection or an individual skill into a supported agent environment. To install a specific release, set `RELEASE_TAG` to its Git tag:
 
 ```sh
-npx skills@latest add https://github.com/theGeekist/skills/tree/v1.10.0
+npx skills@latest add "https://github.com/theGeekist/skills/tree/$RELEASE_TAG"
 ```
 
-The v1.10.0 release will include a dedicated ChatGPT plugin archive. [Client support and installation routes](docs/language-system/integration.md) describe the separate plugin distribution and local checkout options.
+Releases provide a dedicated ChatGPT plugin archive. [Client support and installation routes](docs/language-system/integration.md) describe the separate plugin distribution and local checkout options.
 
 ## Research and design
 
@@ -117,15 +117,15 @@ Read the [research foundations](docs/language-system/research-baseline.md), [fra
 
 ### Source and architecture
 
-The 27 imported skills keep their upstream instructions, commit-pinned attribution and original MIT licence notices. The [external skills review](docs/language-system/external-skills-review.md) records package compatibility, runtime requirements and the source evaluation.
+The 27 imported skills keep their upstream instructions, commit-pinned attribution and original MIT licence notices. Humanizer's 39-pattern catalogue is bundled separately so Codex can load the entry point without losing any guidance. The [external skills review](docs/language-system/external-skills-review.md) records package compatibility, runtime requirements and the source evaluation.
 
-The backend and frontend playbooks express [@pipewrk's architecture rules](docs/language-system/architecture-rule-preservation.md). Geekist's writing guidance helps explain those decisions while their architecture remains attributed to its authors.
+The backend playbook expresses [@pipewrk's architecture rules](docs/language-system/architecture-rule-preservation.md); the frontend playbook expresses Geekist's feature-first rules for ownership, composition and presentation. Geekist's writing guidance explains both.
 
 ## Contribute and inspect
 
 Canonical writing references live in `standards/`; generated skill overviews live in `docs/skills/`. [Contributing](CONTRIBUTING.md) explains how to update references, regenerate outputs and run local checks. [Validation results](docs/language-system/validation-results.md) and [recorded evaluations](evaluations/README.md) describe the scope of available evidence.
 
-README crafted with [Readme Craft](docs/skills/readme-craft.md) · Published by [Geekist](https://geekist.co) · Architecture by [@pipewrk](https://github.com/pipewrk) · [MIT licence](LICENSE)
+README crafted with [Readme Craft](docs/skills/readme-craft.md) · Published by [Geekist](https://geekist.co) · Backend architecture by [@pipewrk](https://github.com/pipewrk) · Frontend architecture by Geekist · [MIT licence](LICENSE)
 
 [checks-badge]: https://github.com/theGeekist/skills/actions/workflows/language-checks.yml/badge.svg
 [checks-url]: https://github.com/theGeekist/skills/actions/workflows/language-checks.yml

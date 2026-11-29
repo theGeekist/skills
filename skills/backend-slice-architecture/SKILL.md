@@ -1,6 +1,6 @@
 ---
 name: backend-slice-architecture
-description: "Use when reviewing or changing backend architecture, package or folder structure, service boundaries, module ownership, APIs, cross-capability workflows or shared infrastructure. Helpful requests include where should this code live, what belongs in this module, review this backend structure and how should these services coordinate. Apply the Geekist capability-first rules while preserving the repository's stack and existing decisions."
+description: "Design or review backend architecture using Geekist's capability-first rules: service boundaries, modules, APIs, folder structure, shared code and orchestration."
 license: MIT
 metadata:
   author: Geekist

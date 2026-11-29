@@ -1,6 +1,6 @@
 # Portable skills, specific activation evidence
 
-Reviewed 29 October 2026. Purpose-specific skills with short metadata and conditional references follow the portable Agent Skills model. The package can be shared; reliable selection and resource loading must also be checked in the client that runs it.
+Purpose-specific skills with short metadata and conditional references follow the portable Agent Skills model. The package can be shared; reliable selection and resource loading must also be checked in the client that runs it.
 
 ## What travels across agents
 
@@ -21,7 +21,7 @@ A fresh agent choosing from a supplied metadata catalogue is useful selection ev
 
 ## Documented installation routes
 
-The following routes were reviewed on 29 October 2026. Refer to the linked client documentation when selecting a supported surface.
+Use the linked client documentation to select a supported surface.
 
 | Host surface | Route | Integration boundary |
 | --- | --- | --- |
@@ -42,26 +42,17 @@ OpenAI's documentation says the initial list can shorten descriptions and, at su
 
 More skills trade a larger metadata catalogue for smaller activated bodies. Measure both. Avoid an umbrella skill that repeats specialist workflows or requires a second activation for every ordinary task. A marketing agent is a role, not a different file format: its request should match marketing-specific terms without requiring architecture vocabulary. Test competitor descriptions and unrelated requests so improved recall does not become excessive activation.
 
-## Offline selection analysis
+## Discovery and compatibility
 
-[Google's skill-reach](https://github.com/google/skill-reach) is a relevant existing Apache-2.0 evaluation tool. Its README describes offline frontmatter linting and lexical overlap analysis, plus empirical probes through supported agent runtimes. The tool was installed and its offline lint/overlap commands were executed against the final 11-skill catalogue, using the local keyword driver. Strict lint returned success with no warnings or errors and four informational handoff suggestions. A lexical score is a collision signal rather than native activation evidence.
+Keep activation descriptions below 1,024 characters and the collection below 7,600 characters. Concise descriptions leave headroom for hosts with constrained discovery budgets. Lead with the user's task and distinctive selection cues.
 
-### Executed offline checks
+Use [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) to inspect host-specific catalogue and body budgets. Keep detailed guidance in local references where appropriate.
 
-The isolated checkout is pinned to `d86d81fa35c0705a4d92a1fa2a0b08d48ce044ff`, package version `0.1.0`, with its Apache-2.0 licence and lockfile inspected. Installation used Python 3.12 and `uv sync --frozen --no-dev`; this also installed the checkout's default documentation group. No global agent configuration changed.
+Use [skill-reach](https://github.com/google/skill-reach) to inspect frontmatter, lexical overlap and routing. Include ordinary requests, ambiguous requests, complementary skills and unrelated controls. Lexical routing measures metadata matching rather than live assistant judgement.
 
-Reproduce from that checkout after pointing `CATALOGUE` at an isolated copy of the skills directory:
+See the [selection method](../../evaluations/skill-selection/method.md), [selection cases](../../evaluations/skill-selection/cases.json), [keyword fixtures](../../evaluations/skill-selection/skill-reach-queries.json) and [recorded compatibility evidence](../../evaluations/portability/offline-manifest.json).
 
-```sh
-.venv/bin/reach lint --strict "$CATALOGUE" --agent keyword --format json
-.venv/bin/reach overlap "$CATALOGUE" --all --no-truncate --agent keyword --format json
-```
-
-Both commands returned exit code `0`. The lint suggestions identify backend/frontend and decision/task vocabulary overlap. They are informational: preserve the explicit task boundaries and exercise ambiguous requests rather than add mandatory sibling dependencies to independently installable skills.
-
-The nearest lexical pairs are backend/frontend (rival ratios 0.52/0.56), marketing/interface (0.44/0.44) and decisions/tasks (0.36/0.30). No skill was outranked by another for its own vocabulary in this analysis. These figures help choose collision cases; they are not precision, recall or native-trigger success rates.
-
-[Raw results and source hashes](../../evaluations/portability/offline-manifest.json) identify the exact skill files analysed. The first snapshot is retained separately under `evaluations/portability/initial/`; the final run follows the task-description boundary refinement. This offline analysis made no model calls or native client probes. Native activation is outside the recorded result.
+Humanizer's entry point links to its complete pattern catalogue. Keep the entry point within its 16 KB package budget. Use explicit currency notation such as USD where a host might interpret dollar-number sequences as positional arguments.
 
 ## Evidence boundary
 

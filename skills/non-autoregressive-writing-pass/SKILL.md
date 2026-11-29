@@ -1,6 +1,6 @@
 ---
 name: non-autoregressive-writing-pass
-description: Revisit a completed draft with global knowledge of its argument, then revise its title, subtitle, headings, paragraph heads, and paragraph-to-paragraph transitions. Use when display text no longer fits the finished work; when openings feel generic, abrupt, weak, or begin with a rejected alternative before reaching the point; when paragraphs are individually clear but do not build on one another; when a finished abstract needs a stronger first sentence; or when final sentences do not close one paragraph naturally or prepare the relation to the next.
+description: "Give a finished draft a final structural edit: align its title, abstract, headings, paragraph openings, transitions and endings with the complete argument."
 ---
 
 # Non-Autoregressive Writing Pass

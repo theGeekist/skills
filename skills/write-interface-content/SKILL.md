@@ -1,6 +1,6 @@
 ---
 name: write-interface-content
-description: "Use when writing or reviewing UX copy, microcopy or text inside an app or website: buttons, labels, forms, field hints, validation, errors, empty and loading states, progress, success messages, dashboards, onboarding, tooltips and notifications. Ground each message in what the product actually does and make the next action clear."
+description: "Write or review UX copy and microcopy for app and website interfaces: buttons, labels, forms, errors, loading and empty states, onboarding and notifications."
 ---
 
 # Write interface content

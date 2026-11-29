@@ -7,7 +7,7 @@ Write or refine clear, persuasive website and product copy.
 
 ## When to use it
 
-When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names the evidence that would unlock it. No AI tells like 'it's not X, it's Y' or 'no X, no Y, no Z'. For editing, see copy-editing. For emails, see emails. For the offer, see offers.
+When the user wants to write or revise page copy (homepage, landing, pricing, feature), or choose which headline, promise, or message to lead with. Diagnose the input first (blank brief, established voice, or point edit), then make the edit the task needs. Ground claims in evidence, and name the evidence needed to support a revised claim. Prefer direct, specific language and concrete promises. For editing, see copy-editing. For emails, see emails. For the offer, see offers.
 
 Example request:
 
@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/copywriting/SKILL.md) and [b
 
 ## Practices behind this skill
 
-Upstream skill from coreyhaines31/marketingskills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from coreyhaines31/marketingskills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/blob/2bf95edb4ebd37198ab7fd18b99ba95c2145ec64/skills/copywriting/SKILL.md)
 

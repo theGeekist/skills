@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/ecosystem-inclusion-operator
 
 ## Practices behind this skill
 
-Upstream skill from marketingskills/open-source-growth; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from marketingskills/open-source-growth; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [marketingskills/open-source-growth](https://github.com/marketingskills/open-source-growth/blob/bed1df081f9dd6908581fa4c68ff99b3762f3be3/skills/ecosystem-inclusion-operator/SKILL.md)
 

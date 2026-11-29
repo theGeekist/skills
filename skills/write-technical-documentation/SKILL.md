@@ -1,6 +1,6 @@
 ---
 name: write-technical-documentation
-description: "Use when someone asks to explain a codebase, system, API, integration, architecture or technical behaviour. Covers README files, developer onboarding, guides, tutorials, how-to material, architecture overviews, API references, technical specifications, research write-ups and spike findings. Organise detail around what the reader needs to understand or do."
+description: "Explain codebases, systems, APIs, integrations and technical behaviour. Write READMEs, onboarding guides, tutorials, architecture overviews, references and specifications."
 ---
 
 # Write technical documentation

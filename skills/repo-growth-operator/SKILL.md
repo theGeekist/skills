@@ -1,11 +1,6 @@
 ---
 name: repo-growth-operator
-description: >-
-  Grow an open-source agent skill repo by auditing positioning, README, install
-  flow, demos, launch assets, marketplace metadata, contribution paths, and
-  OSS-to-paid conversion. Use when the user wants to increase GitHub stars,
-  installs, contributors, repo trust, agent-skill directory visibility, or
-  revenue from an open-source repo.
+description: "Grow an open-source repo's discovery, installs, contributors and adoption. Audit its positioning, README, install flow, demos, metadata and route to paid use."
 ---
 
 # Repo Growth Operator

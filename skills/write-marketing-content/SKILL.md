@@ -1,6 +1,6 @@
 ---
 name: write-marketing-content
-description: "Use when writing or improving product descriptions, value propositions, product positioning, README introductions, home or landing pages, portfolio narratives, launch announcements, newsletters or social posts. Also use when asked to make a product sound clearer, more compelling, interesting or memorable. Match the audience and support every product claim with source facts."
+description: "Make products easier to understand and more compelling. Write positioning, descriptions, README introductions, landing pages, launch copy, newsletters and social posts."
 ---
 
 # Write marketing content

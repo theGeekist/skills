@@ -1,6 +1,6 @@
 # Preserve architecture meaning while improving language
 
-The backend and frontend playbooks define architecture rules, including defaults, permissions, exceptions and prescribed responses. Editorial changes can improve their organisation and wording while preserving those meanings. Changes to architectural requirements belong in an explicit architecture proposal rather than an unmarked copyedit.
+The backend and frontend playbooks define architecture rules, including defaults, permissions, exceptions and prescribed responses. Editorial changes can improve their organisation and wording while preserving those meanings. Changes to architectural requirements need explicit owner direction or a distinct architecture proposal, and are recorded separately from wording-preservation reviews.
 
 ## Compare against the governing source
 

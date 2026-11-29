@@ -1,6 +1,6 @@
 ---
 name: review-project-language
-description: "Use when someone asks to edit, review, proofread, tighten, polish, rewrite or improve prose. Works with drafts, READMEs, reports, research findings, implementation tasks, messages and documents, including a finishing pass after another skill has drafted them. Preserve the author's meaning and deliberate voice while improving clarity, flow, terminology and navigation."
+description: "Review, proofread or polish project writing, including READMEs, research, reports, tasks and messages. Improve clarity, terminology and flow while preserving meaning and voice."
 ---
 
 # Review project language

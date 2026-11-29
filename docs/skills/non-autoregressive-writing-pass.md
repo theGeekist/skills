@@ -7,7 +7,7 @@ Revise a completed draft's title, headings and transitions with the whole piece 
 
 ## When to use it
 
-Use when display text needs to match a finished argument; when an opening feels generic, abrupt or leads with an alternative before the point; when paragraphs read clearly on their own but fail to build; when a finished abstract needs a stronger first sentence; or when final sentences need to close one paragraph and prepare the next.
+Use when display text needs to match a finished argument, an opening feels generic or abrupt, or paragraphs read clearly alone but fail to build. Also use when a finished abstract needs a stronger first sentence or final sentences need to close one paragraph and prepare the next.
 
 Example request:
 
@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/non-autoregressive-writing-p
 
 ## Practices behind this skill
 
-Upstream skill from msimchowitz/writing-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from msimchowitz/writing-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [msimchowitz/writing-skills](https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/non-autoregressive-writing-pass/SKILL.md)
 

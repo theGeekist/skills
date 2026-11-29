@@ -1,6 +1,6 @@
 ---
 name: general-writing
-description: Edit drafts into clearer, sharper, more human prose while preserving the writer's meaning and personal voice, or audit prose for specific AI-slop patterns without rewriting it. Use for general writing, line editing, clarity and voice revisions, concision, directness, AI-sounding prose, or requests to detect whether writing reads like AI.
+description: "Edit, tighten or polish any prose for clarity, directness and personal voice without changing its meaning. Audit AI-sounding writing for specific patterns."
 ---
 
 # General Writing

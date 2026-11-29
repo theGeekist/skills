@@ -7,7 +7,7 @@ Shape a clear, visual GitHub README that guides readers from first impression to
 
 ## When to use it
 
-Generate and improve README files using a 3-tier layout strategy, GitHub-native formatting patterns, badge guidance, and a state-driven workflow. Use when the user says "write a README", "generate a README", "create a README", "improve this README", "review my README", "make my README better", "add badges", or "fix my README layout". For logo generation and comparison screenshots, Node.js 18+ and the npm packages listed in package.json power the bundled scripts; scripts/setup.sh installs those packages.
+Create, review or improve GitHub README files with progressive structure, native formatting, badges and visuals. Use for requests about README copy, structure, badges or layout. The bundled logo and screenshot scripts use Node.js 18+ and the npm packages listed in `package.json`. Run `scripts/setup.sh` to install those packages.
 
 Example request:
 
@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/readme-craft/SKILL.md) and [
 
 ## Practices behind this skill
 
-Upstream skill from motiful/readme-craft; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Adapted from motiful/readme-craft, with guidance on README structure, visuals and progressive detail. Attribution and the upstream MIT licence accompany the package.
 
 - [motiful/readme-craft](https://github.com/motiful/readme-craft/blob/7bcde93a01b4834eb5974fa457a0c241064c4429/SKILL.md)
 

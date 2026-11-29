@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/positioning-messaging-framew
 
 ## Practices behind this skill
 
-Upstream skill from adam-lagerhausen/b2b-marketing-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from adam-lagerhausen/b2b-marketing-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [adam-lagerhausen/b2b-marketing-skills](https://github.com/adam-lagerhausen/b2b-marketing-skills/blob/cce10438ff2d011cb7ed1ac99023a862503f6e15/skills/positioning-messaging-framework/SKILL.md)
 

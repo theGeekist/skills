@@ -1,6 +1,6 @@
 ---
 name: writing-cadence
-description: Diagnose and revise prose with staccato runs, uniform sentence lengths, repeated openings, mechanical clause structures, repeated contrast formulas, or abstract process framing that hides the actor and delays the real comparison. Use for requests about cadence, rhythm, meter, sentence variety, choppy prose, monotonous prose, or patterns such as "not X but Y" and "treats X as Y, not Z."
+description: "Improve prose that sounds choppy, monotonous or mechanical. Diagnose sentence rhythm, repeated openings, uniform lengths and formulaic contrasts."
 ---
 
 # Writing Cadence

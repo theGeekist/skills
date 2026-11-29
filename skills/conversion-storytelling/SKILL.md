@@ -1,6 +1,6 @@
 ---
 name: conversion-storytelling
-description: Shapes truthful product narratives, message maps, proof, and CTAs for websites, landing pages, pricing, checkout, onboarding, and app flows, and adapts approved stories to video, thumbnail, and social briefs. Use when a surface must move a qualified audience to a credible next action without losing SEO, accessibility, or truth.
+description: "Turn product facts into a persuasive customer journey with messages, proof and calls to action across websites, pricing, checkout, onboarding and campaigns."
 ---
 
 # Conversion Storytelling

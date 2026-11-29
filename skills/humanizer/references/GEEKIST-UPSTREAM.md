@@ -1,8 +1,8 @@
 # Upstream source and attribution
 
-This skill is included verbatim from [msimchowitz/writing-skills](https://github.com/msimchowitz/writing-skills/tree/214981fe02326f27b0fc8790d00eb4b731607073) at commit `214981fe02326f27b0fc8790d00eb4b731607073`.
+This skill is based on [msimchowitz/writing-skills](https://github.com/msimchowitz/writing-skills/tree/214981fe02326f27b0fc8790d00eb4b731607073) at commit `214981fe02326f27b0fc8790d00eb4b731607073`.
 
-The upstream `SKILL.md` and its selected supporting files are reproduced without editorial changes. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
+All 39 numbered pattern definitions, examples and detection guidance are preserved verbatim in [`humanizer-pattern-catalogue.md`](humanizer-pattern-catalogue.md). The bundled reference keeps the entry point compact and provides the complete pattern guidance. The entry point retains the original workflow and output instructions and links to the catalogue. Geekist adapts its activation description for local discovery and includes this attribution record, a local copy of the required interface icons, and the upstream licence text in `LICENSE.upstream`.
 
 Source skill path: [`for-agents/humanizer/SKILL.md`](https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/humanizer/SKILL.md)
 

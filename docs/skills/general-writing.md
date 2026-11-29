@@ -7,7 +7,7 @@ Edit prose for clarity, cadence and voice while preserving the writer's meaning.
 
 ## When to use it
 
-Edit drafts into clearer, sharper, more human prose while preserving the writer's meaning and personal voice, or audit prose for specific AI-slop patterns without rewriting it. Use for general writing, line editing, clarity and voice revisions, concision, directness, AI-sounding prose, or requests to detect whether writing reads like AI.
+Edit drafts into clearer, sharper, more human prose while preserving the writer's meaning and personal voice, or identify specific AI-writing patterns in a focused prose audit. Use for general writing, line editing, clarity and voice revisions, concision, directness, AI-sounding prose, or requests to assess whether writing reads like AI.
 
 Example request:
 
@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/general-writing/SKILL.md) an
 
 ## Practices behind this skill
 
-Upstream skill from msimchowitz/writing-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from msimchowitz/writing-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [msimchowitz/writing-skills](https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/general-writing/SKILL.md)
 

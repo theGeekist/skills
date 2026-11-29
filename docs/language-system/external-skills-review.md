@@ -1,6 +1,6 @@
 # External skill source evaluation
 
-This review covers each repository and reference raised in the product-narrative discussion. The 27 selected skills are compiled as separate packages from pinned upstream commits, with selected supporting files included. When a source name already exists in the collection, the package metadata gets a distinct name while the upstream instructions stay intact. Geekist adds catalogue and interface metadata, the original licence notice, attribution records and local interface icons.
+This review covers the sources selected for the 27 imported skills. Each package comes from a pinned upstream commit and includes its selected supporting files. Geekist gives each package a distinct `name` and a concise activation description so the full catalogue fits client startup limits. Two examples use a `USD` prefix for currency amounts so Claude Code does not parse them as argument placeholders; the values stay the same. Upstream instructions remain intact apart from this formatting adjustment. Each package also includes the original licence, commit-pinned attribution and local interface icons.
 
 ## Evaluation scope
 
@@ -40,27 +40,24 @@ Each source link is pinned to the commit included in this collection. Every copi
 
 The sources address different jobs: positioning establishes what a product means in its market; storytelling shapes how that meaning is remembered; README and launch skills turn it into a developer-facing experience; developer-marketing playbooks address adoption paths; editing skills improve prose. There is real overlap in README writing, copywriting, messaging and humanisation. Each skill remains independently selectable, and projects can combine them when useful.
 
-The catalogue also widens five Geekist writing triggers so ordinary requests can reach general writing, product communication, technical explanation, implementation-task writing and prose review without the user naming a skill or matching a narrow phrase.
+Geekist writing skills use ordinary request language to make general writing, product communication, technical explanation, implementation tasks and prose review discoverable without explicit invocation.
 
 ## Licence handling
 
 All 15 selected source repositories were checked for an MIT licence before their files were copied. Every imported package has the full original notice in `LICENSE.upstream`, preserving the upstream copyright holder and permission terms. Each upstream notice continues to apply to its source material alongside Geekist's root licence for Geekist-authored work.
 
-## Limitations and next evaluation
-
 ## Compatibility and runtime notes
 
-The pinned Agent Skills validator reports five exact upstream notices. Each is recorded in [`upstream-compatibility.json`](../../standards/upstream-compatibility.json), including its effect and available resolution. CI accepts only those exact messages and checks that every recorded notice still occurs. A different message or a new failure blocks the check.
+The pinned Agent Skills validator reports four exact upstream frontmatter notices. Each is recorded in [`upstream-compatibility.json`](../../standards/upstream-compatibility.json), including its effect and available resolution. CI accepts only those exact messages and checks that every recorded notice still occurs. A different message or a new failure blocks the check.
 
 | Skill | Validator result | Practical effect |
 |---|---|---|
-| `bespoke` | Its 1,082-character description exceeds the 1,024-character limit. | Strict validators can reject its metadata before installation or discovery. |
 | `developer-marketing-playbook` | Frontmatter includes `source` and `tags`, fields outside the validator schema. | Strict validators can reject the package before loading its instructions. |
 | `gingiris-github-star-growth` | Frontmatter includes `when_to_use`, a field outside the validator schema. | Strict validators can reject the package before loading its instructions. |
 | `portfolio-positioning` | Frontmatter includes `argument-hint` and `version`, fields outside the validator schema. | Strict validators can reject the package before loading its instructions. |
 | `storytelling-framework` | Frontmatter includes `argument-hint` and `version`, fields outside the validator schema. | Strict validators can reject the package before loading its instructions. |
 
-The isolated-package check now covers every bundled Markdown file. [`upstream-compatibility.json`](../../standards/upstream-compatibility.json) records each exact link whose target is a generated README destination, a placeholder, a sibling skill, or a repository-root file. The practical effect and resolution are recorded beside each link. The discovered package resource omissions were Readme Craft's `docs/logo-gallery.md` and its preview SVGs, plus GitHub Launch Studio's `benchmarks/representative-tools.json`; these files are now included from their pinned MIT sources.
+The isolated-package check covers every bundled Markdown file. [`upstream-compatibility.json`](../../standards/upstream-compatibility.json) records each exact link whose target is a generated README destination, a placeholder, a sibling skill, or a repository-root file. The practical effect and resolution are recorded beside each link. Readme Craft includes its logo gallery and preview SVGs; GitHub Launch Studio includes its representative-tool benchmarks.
 
 | Package | Runtime and external services | Scope |
 |---|---|---|
@@ -73,6 +70,8 @@ Readme Craft's `scripts/setup.sh` installs its npm dependencies. The comparison 
 
 Other imported packages include scripts or external workflow steps. Those files remain source-faithful; this review did not execute them. One open-source-growth example references an image path absent from the pinned upstream commit, which is recorded here as an upstream example limitation.
 
-The team plans to assess output quality organically through real project work, using verified product facts and project context as the evaluation basis.
+## Discovery and evaluation
 
-A useful comparison would give a few relevant skills the same verified product facts, repository context and target reader. Review the outputs for positioning accuracy, intrigue, specificity, visual demonstration and technical trust. Keep all skills individually available regardless of the results.
+Keep activation descriptions concise, specific and recognisable from ordinary requests. Preserve independent selection and relevant skill combinations. See [portability](portability.md) for catalogue budgets and compatibility checks, and [selection evaluation](selection-evaluation.md) for the evaluation method.
+
+Evaluate relevant skills against the same verified source facts, repository context and reader needs. Assess positioning accuracy, clarity, specificity, visual demonstration and technical trust.

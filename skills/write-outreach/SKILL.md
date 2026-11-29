@@ -1,6 +1,6 @@
 ---
 name: write-outreach
-description: "Use when drafting, editing or reviewing an email, LinkedIn DM, pitch, introduction, referral request, reconnection or follow-up to one person. Works for founder outreach, freelance and consulting enquiries, recruiting messages and professional relationship-building. Ground the message in what the author knows and wants to say; keep the voice natural and the ask appropriate."
+description: "Draft or refine one-to-one outreach: LinkedIn DMs, emails, introductions, pitches, referrals, reconnections and follow-ups for work, recruiting or partnerships."
 ---
 
 # Write outreach

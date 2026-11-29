@@ -7,7 +7,7 @@ Write research prose with precision, personality and care for the reader.
 
 ## When to use it
 
-Write or revise prose in the voice of a thoughtful, careful, precise academic who cares deeply about reader understanding and writes with personality and purpose. Use for research exposition, scholarly articles, textbook-style explanations, academic summaries, or drafts that should avoid corporate, LinkedIn, Reddit, and GitHub register.
+Write or revise prose in the voice of a thoughtful, careful, precise academic who cares deeply about reader understanding and writes with personality and purpose. Use for research exposition, scholarly articles, textbook-style explanations, academic summaries, or drafts for a scholarly register with reader-focused precision and personality.
 
 Example request:
 
@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/academic-voice/SKILL.md) and
 
 ## Practices behind this skill
 
-Upstream skill from msimchowitz/writing-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from msimchowitz/writing-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [msimchowitz/writing-skills](https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/academic-voice/SKILL.md)
 

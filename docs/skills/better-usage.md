@@ -7,7 +7,7 @@ Repair word choices that misstate the action or relationship.
 
 ## When to use it
 
-Use when prose is grammatical but a verb misstates its subject or object; when a claim or section appears to act; when vague personification hides a relationship; when an abstract process hides its actor or implies a review absent from the sources; or when a verb replacement still leaves a relation that needs a concrete intermediate noun.
+Use when prose is grammatical but a verb misstates its subject or object, a claim or section appears to act, vague personification hides a relationship, or an abstract process hides its actor or implies a review absent from the sources. Also use when a verb replacement still leaves a relation that needs a concrete intermediate.
 
 Example request:
 
@@ -43,7 +43,7 @@ Read the [complete skill instructions](../../skills/better-usage/SKILL.md) and [
 
 ## Practices behind this skill
 
-Upstream skill from msimchowitz/writing-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Upstream skill from msimchowitz/writing-skills; the instruction body and bundled source files are preserved, while Geekist adapts the activation description for concise client discovery. Attribution and the original MIT licence notice accompany the package.
 
 - [msimchowitz/writing-skills](https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/better-usage/SKILL.md)
 

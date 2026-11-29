@@ -52,7 +52,7 @@ Read the [complete skill instructions](../../skills/humanizer/SKILL.md) and [bun
 
 ## Practices behind this skill
 
-Upstream skill from msimchowitz/writing-skills; copied without editorial changes. Attribution and the exact MIT licence notice accompany the files.
+Adapted from msimchowitz/writing-skills. The entry point links to a complete 39-pattern catalogue with definitions, examples and detection guidance. Attribution and the upstream MIT licence accompany the package.
 
 - [msimchowitz/writing-skills](https://github.com/msimchowitz/writing-skills/blob/214981fe02326f27b0fc8790d00eb4b731607073/for-agents/humanizer/SKILL.md)
 
