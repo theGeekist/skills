@@ -1,8 +1,8 @@
 # Upstream source and attribution
 
-This skill is included verbatim from [motiful/readme-craft](https://github.com/motiful/readme-craft/tree/7bcde93a01b4834eb5974fa457a0c241064c4429) at commit `7bcde93a01b4834eb5974fa457a0c241064c4429`.
+This skill is adapted from [motiful/readme-craft](https://github.com/motiful/readme-craft/tree/7bcde93a01b4834eb5974fa457a0c241064c4429) at commit `7bcde93a01b4834eb5974fa457a0c241064c4429`.
 
-The upstream `SKILL.md` and its selected supporting files are reproduced without editorial changes. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
+Geekist adapts the `SKILL.md` frontmatter for local skill identity and discovery. The upstream instruction body and selected supporting files are preserved. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
 
 Source skill path: [`SKILL.md`](https://github.com/motiful/readme-craft/blob/7bcde93a01b4834eb5974fa457a0c241064c4429/SKILL.md)
 

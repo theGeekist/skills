@@ -1095,7 +1095,7 @@
           "url": "https://github.com/phuryn/work-humanizer/blob/0a9065791d021f3dda695f3887cb2ae4c0eacbcf/skills/work-humanizer/SKILL.md"
         }
       ],
-      "activation_description": "Humanise professional writing without changing facts or commitments. Rewrite work emails, support, HR, legal and marketing copy or build a draft from the author's notes or answers.",
+      "activation_description": "Humanise workplace writing, preserving facts and commitments. Rewrite emails, support, HR, legal and marketing copy, or interview the author and draft from their answers, notes or voice memos.",
       "interface": {
         "icon_small": "./assets/geekist-small.svg",
         "icon_large": "./assets/geekist.svg",

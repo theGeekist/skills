@@ -49,19 +49,13 @@ The skill is then invoked as `/humanizer:humanizer`.
 
 Any agent harness can use the skill directly because its runtime entry point is `SKILL.md`. Keep the bundled `references/humanizer-pattern-catalogue.md` beside it so the skill can consult the full pattern definitions and examples.
 
-For example:
+From the root of a local checkout of the Geekist Skills repository, copy Humanizer and the four companion skills it invokes. Keep their directories together so relative links resolve:
 
 ```bash
-git clone https://github.com/blader/humanizer.git /path/to/your/skills/humanizer
-```
-
-Or, if you already have this repo cloned:
-
-```bash
-mkdir -p /path/to/your/skills/humanizer
-cp SKILL.md /path/to/your/skills/humanizer/
-mkdir -p /path/to/your/skills/humanizer/references
-cp references/humanizer-pattern-catalogue.md /path/to/your/skills/humanizer/references/
+mkdir -p /path/to/your/skills
+for skill in humanizer better-usage academic-voice writing-cadence non-autoregressive-writing-pass; do
+  cp -R "skills/$skill" /path/to/your/skills/
+done
 ```
 
 ## Usage

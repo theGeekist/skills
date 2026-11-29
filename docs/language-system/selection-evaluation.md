@@ -98,6 +98,6 @@ explicit-only Codex chooser metadata, ordinary request fixtures and standalone
 frontmatter fences. They pass. These checks establish packaging and shared-source
 consistency; they cannot decide whether prose is useful.
 
-The 29 November editorial revision adds 14 `organic-*` cases to the existing 24 selection cases. These cover natural wording, overlapping skills, combined authoring tasks and unrelated controls. Multiple acceptable primary skills are recorded where appropriate. These fixtures are prepared for fresh-context and native-client evaluation; they have not yet been scored against the revised catalogue.
+The 29 November editorial revision adds 15 `organic-*` cases to the existing 24 selection cases. These cover natural wording, overlapping skills, combined authoring tasks and unrelated controls. Multiple acceptable primary skills are recorded where appropriate. These fixtures are prepared for fresh-context and native-client evaluation; they have not yet been scored against the revised catalogue.
 
 Native runtime activation is outside these catalogue and staged-authoring results. The evidence establishes agent selection from supplied metadata and resource access in the recorded cases. It does not establish human-reader comprehension or universal cross-agent support.

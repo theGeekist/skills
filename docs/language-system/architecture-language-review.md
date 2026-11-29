@@ -19,7 +19,7 @@ On 29 November 2026, the repository owner requested these additions to the activ
 
 - Separate presentational responsibilities from stateful or logical responsibilities.
 - Let layout containers handle spatial composition while feature owners retain business logic.
-- Keep UI copy in dictionaries and reference it from JSX. Server-supplied text is the exception.
+- Keep UI copy in dictionaries and reference it from the view (JSX or the framework's equivalent UI syntax). Server-supplied text is the exception.
 - Favour functional programming and composable functions.
 - Treat three or more JSX nesting levels as a signal to reconsider composition.
 - Colocate related stateful components. Multiple component functions can share a file when they belong together. One component per file is not inherently desirable.

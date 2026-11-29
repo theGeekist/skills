@@ -94,7 +94,7 @@ The result should identify the affected boundary and relevant rule, using the ac
 
 ## Frontend slice architecture
 
-[`frontend-slice-architecture`](../../skills/frontend-slice-architecture/SKILL.md) applies [@pipewrk](https://github.com/pipewrk)'s original frontend rules. Features own their behaviour; scenes compose pages and screens; sharing is earned through repetition. Microsoft and Google writing principles inform explanation, while the architectural authority stays with the original rules.
+[`frontend-slice-architecture`](../../skills/frontend-slice-architecture/SKILL.md) applies Geekist's feature-first frontend rules and the owner's subsequent additions. Features own their behaviour; scenes compose pages and screens; sharing is earned through repetition. Microsoft and Google writing principles inform explanation, while the architectural authority stays with the original rules.
 
 **Example request:** “Review the cancellation feature and its web and mobile scenes without changing our framework.”
 

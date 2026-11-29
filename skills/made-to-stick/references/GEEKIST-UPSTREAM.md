@@ -1,8 +1,8 @@
 # Upstream source and attribution
 
-This skill is included verbatim from [wondelai/skills](https://github.com/wondelai/skills/tree/c37678106e63ef1c5472d848fb3d8b8c5b33fafe) at commit `c37678106e63ef1c5472d848fb3d8b8c5b33fafe`.
+This skill is adapted from [wondelai/skills](https://github.com/wondelai/skills/tree/c37678106e63ef1c5472d848fb3d8b8c5b33fafe) at commit `c37678106e63ef1c5472d848fb3d8b8c5b33fafe`.
 
-The upstream `SKILL.md` and its selected supporting files are reproduced without editorial changes. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
+Geekist adapts the `SKILL.md` frontmatter for local skill identity and discovery. The upstream instruction body and selected supporting files are preserved. Geekist adds this attribution record, a local copy of the required Geekist interface icons, and the upstream licence text in `LICENSE.upstream`.
 
 Source skill path: [`made-to-stick/SKILL.md`](https://github.com/wondelai/skills/blob/c37678106e63ef1c5472d848fb3d8b8c5b33fafe/made-to-stick/SKILL.md)
 

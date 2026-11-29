@@ -17,7 +17,7 @@ Amber (watch):
 * imports begin reaching into feature internals,
 * onboarding feedback says “hard to find where behaviour lives”.
 * a layout container owns feature business logic;
-* user-facing UI copy sits inline in JSX;
+* user-facing UI copy sits inline in JSX or the framework's equivalent UI syntax;
 * stateful and presentational responsibilities are hard to distinguish;
 * JSX is nested three or more levels deep, which is a prompt to inspect composition rather than an automatic defect;
 * related stateful components are split across files without a useful ownership or navigation reason.

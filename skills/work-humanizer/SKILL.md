@@ -1,6 +1,6 @@
 ---
 name: work-humanizer
-description: "Humanise professional writing without changing facts or commitments. Rewrite work emails, support, HR, legal and marketing copy or build a draft from the author's notes or answers."
+description: "Humanise workplace writing, preserving facts and commitments. Rewrite emails, support, HR, legal and marketing copy, or interview the author and draft from their answers, notes or voice memos."
 ---
 
 # work-humanizer

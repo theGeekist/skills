@@ -44,7 +44,7 @@ A feature's **public surface**, or public application programming interface (API
 
 - Give presentational components and stateful or logical components distinct responsibilities. Presentational components render and compose UI. Stateful components own interaction state and feature logic.
 - Let layout containers drive layout and spatial composition. Keep business logic with the feature that owns it.
-- Keep user-facing UI copy in dictionaries and reference those entries from JSX. Text supplied directly by the server is an exception.
+- Keep user-facing UI copy in dictionaries and reference those entries from the view (JSX or the framework's equivalent UI syntax). Text supplied directly by the server is an exception.
 - Prefer functional programming and composable functions when structuring UI behaviour.
 - Treat JSX nesting three or more levels deep as a signal to reconsider composition. Use judgement; the depth alone does not require a change.
 - Colocate related stateful components. Multiple component functions can live in one file when they belong together. One component per file is not inherently desirable.

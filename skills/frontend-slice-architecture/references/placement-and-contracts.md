@@ -94,7 +94,7 @@ Keep rendering, spatial composition and business behaviour easy to distinguish:
 
 * Presentational components render and compose UI. Stateful or logical components own interaction state and feature behaviour. Separate these responsibilities when it clarifies the code.
 * Layout containers drive layout and spatial composition; business logic stays with the feature that owns it.
-* Put user-facing UI copy in dictionaries and reference those entries from JSX. Text supplied directly by the server is an exception.
+* Put user-facing UI copy in dictionaries and reference those entries from the view (JSX or the framework's equivalent UI syntax). Text supplied directly by the server is an exception.
 * Prefer functional programming and composable functions for UI behaviour.
 * Three or more levels of JSX nesting are a design signal to reconsider composition, not a hard limit.
 * Keep related stateful components close together. Multiple component functions may share a file when they belong together; one component per file is not inherently desirable.

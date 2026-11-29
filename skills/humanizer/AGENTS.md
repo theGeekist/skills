@@ -9,7 +9,7 @@ A portable agent skill implemented entirely as Markdown. The runtime artifact is
 ## Key files
 
 - `SKILL.md` — the portable entry point, with the workflow, invocation modes and output contract.
-- `references/humanizer-pattern-catalogue.md` — the canonical, numbered pattern list with before/after examples and detection guidance. **This is the source of truth for pattern content.**
+- `references/humanizer-pattern-catalogue.md` — the bundled numbered pattern list with before/after examples and detection guidance. In the Geekist repository, `../../standards/humanizer-pattern-catalogue.md` is the source of truth; edit it and run `python3 scripts/sync-language-references.py` from the repository root to refresh the bundled copy.
 - `README.md` — for humans: installation, usage, a summary table of the patterns, and a version history.
 - `.claude-plugin/plugin.json` — optional Claude Code plugin manifest.
 - `.claude-plugin/marketplace.json` — optional single-repo marketplace entry so `/plugin marketplace add blader/humanizer` works.

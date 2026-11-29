@@ -463,6 +463,18 @@
         "write-technical-documentation",
         "frontend-slice-architecture"
       ]
+    },
+    {
+      "id": "organic-work-interview",
+      "prompt": "Ask me a few questions about this voice memo, then use my answers to draft a workplace update that sounds like me.",
+      "primary": [
+        "work-humanizer"
+      ],
+      "allowed_companions": [
+        "bespoke",
+        "general-writing"
+      ],
+      "reject": []
     }
   ]
 }
