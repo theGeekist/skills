@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://geekist.co"><img src="assets/branding/readme-banner.svg" width="720" alt="Geekist Skills: clear agent prose, consistent project meaning"></a>
+  <a href="https://geekist.co"><img src="assets/branding/readme-banner.png" width="100%" alt="Geekist Skills: clear agent prose, consistent project meaning"></a>
 </p>
 
 # Geekist Skills
